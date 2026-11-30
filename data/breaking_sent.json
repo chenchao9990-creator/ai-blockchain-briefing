@@ -2098,5 +2098,17 @@
     "url": "https://www.coindesk.com/business/2026/11/27/tether-can-freeze-stolen-crypto-in-minutes-getting-it-back-can-take-years",
     "published_at": "2026-11-27T10:00:00+00:00",
     "sent_at": "2026-11-27T10:05:50.491515+00:00"
+  },
+  {
+    "key": "d56ac25a47498a790203",
+    "headline": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+    "story": "Nvidia CEO Jensen Huang has announced plans for the company to \"enhance\" the compliance, training, and operations processes that are supposed to stop banned countries from getting access to its most advanced AI chips. Nvidia is creating three new roles: Chief Compliance Officer, Chief Security Officer, and Vice President of Global Intelligence/National Security (GINS). The […]",
+    "keywords": "GPU (graphics processing unit) | semiconductor supply chain",
+    "category": "AI",
+    "importance_score": "9",
+    "publication": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+    "published_at": "2026-11-30T15:03:11+00:00",
+    "sent_at": "2026-11-30T15:06:09.889372+00:00"
   }
 ]
