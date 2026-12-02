@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="OpenAI and AWS expand cyber deployment, Nvidia and Cerebras split agent inference, AI cryptography research is put in practical context, and bitcoin&#x27;s rebound highlights the importance of rates and market liquidity." />
+    <title>December 2, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 2, 2026</h1>
+        <p class="headline">AI Moves From Model Choice to Production Controls, While Crypto Reprices Security and Macro Risk</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-02.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>The most useful AI news today is about deployment rather than another benchmark. OpenAI and AWS are packaging cyber models with environment evidence and joint engineering, while Nvidia and Cerebras are splitting inference work between specialized systems.</p>
+        <p>In crypto, discussion around AI and cryptography is separating a real research result from an immediate threat to production networks. At the same time, bitcoin&#x27;s rebound after November&#x27;s selloff shows that liquidity and interest-rate expectations still matter more than a single headline.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#openai-aws-cyber-production">1. OpenAI and AWS turn cyber AI into a controlled production workflow</a></li>
+        <li><a href="#nvidia-cerebras-disaggregated-inference">2. Nvidia and Cerebras split agent inference into prompt processing and token generation</a></li>
+        <li><a href="#ai-crypto-research-practical-risk">3. AI cryptography research sharpens migration planning without creating an immediate crypto emergency</a></li>
+        <li><a href="#bitcoin-rebound-rates-liquidity">4. Bitcoin&#x27;s rebound still leaves the market sensitive to rates, liquidity and leverage</a></li>
+      </ol>
+
+      <article id="openai-aws-cyber-production">
+        <p class="story-number">Story 1</p>
+        <h2>OpenAI and AWS turn cyber AI into a controlled production workflow</h2>
+        <p class="source-line">OpenAI &middot; December 1, 2026 &middot; <a href="https://openai.com/index/openai-aws-reinvent-2026/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>OpenAI and AWS expand partnership at re:Invent</em></p>
+
+        <h3>The story</h3>
+        <p>OpenAI said it is expanding its AWS relationship with Cyber models on Amazon Bedrock, AWS credits for eligible essential-services customers and joint engineering support. The announcement also describes linking model-assisted work to AWS Continuum, which uses information about network paths and permissions to help determine whether a vulnerability is actually exploitable.</p>
+        <p>That framing matters because a security finding is not automatically a priority. Teams need evidence about exposure, a way to test a proposed fix and a human decision on whether the change should interrupt planned engineering work.</p>
+
+        <h3>Why it matters</h3>
+        <p>The commercial value of AI security tools increasingly depends on context-aware triage, not only on how many issues a model can identify. That can lower remediation queues and reduce the chance that scarce engineers spend time on unreachable flaws.</p>
+        <p>For enterprise buyers, this is a reminder to assess the whole control loop: data access, approval rights, test evidence, change review and the audit trail after deployment.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether independent users publish measurable reductions in remediation time or false positives.</li>
+          <li>How access to customer environment data is scoped, logged and reviewed.</li>
+          <li>Whether joint engineering support becomes a standard part of AI platform procurement.</li>
+        </ul>
+      </article>
+      <article id="nvidia-cerebras-disaggregated-inference">
+        <p class="story-number">Story 2</p>
+        <h2>Nvidia and Cerebras split agent inference into prompt processing and token generation</h2>
+        <p class="source-line">NVIDIA Newsroom &middot; December 1, 2026 &middot; <a href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference</em></p>
+
+        <h3>The story</h3>
+        <p>Nvidia and Cerebras announced a multiyear collaboration that pairs Nvidia GB300 systems for prompt processing with Cerebras systems for token generation, coordinated by Nvidia Dynamo. The design separates prefill work from decode work, aiming to make long-context, multi-step agents more responsive.</p>
+        <p>The announcement is a useful signal that inference is becoming an architecture problem. Operators can choose different hardware and software paths for different parts of a request rather than asking one accelerator fleet to optimize every workload.</p>
+
+        <h3>Why it matters</h3>
+        <p>Agent workloads can be expensive because they carry long context and generate many tokens across multiple steps. Better workload placement can improve latency, throughput per megawatt and the economics of a product that must serve users continuously.</p>
+        <p>Specialization also adds integration risk. Data movement, observability and service-level accountability become more important when a single customer request crosses multiple systems.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Published performance data for real agent workloads rather than isolated latency tests.</li>
+          <li>Whether cloud buyers can shift capacity between prefill and decode as demand changes.</li>
+          <li>The cost of networking and key-value cache transfer in production deployments.</li>
+        </ul>
+      </article>
+      <article id="ai-crypto-research-practical-risk">
+        <p class="story-number">Story 3</p>
+        <h2>AI cryptography research sharpens migration planning without creating an immediate crypto emergency</h2>
+        <p class="source-line">Anthropic &middot; July 28, 2026 &middot; <a href="https://www.anthropic.com/research/discovering-cryptographic-weaknesses" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Discovering cryptographic weaknesses with Claude</em></p>
+
+        <h3>The story</h3>
+        <p>Recent crypto-market discussion has focused on Anthropic&#x27;s research showing that its Claude Mythos Preview found a faster attack on the HAWK post-quantum signature candidate and improved an attack on reduced-round AES. Anthropic says the HAWK result is specific to that candidate and does not affect other NIST post-quantum signature candidates or lattice cryptography generally.</p>
+        <p>The immediate lesson is not that existing blockchain signatures have been broken. It is that increasingly capable AI can make cryptographic review, verification and migration planning more important, especially for systems designed to hold value or sensitive records for many years.</p>
+
+        <h3>Why it matters</h3>
+        <p>Security claims should distinguish between a research result, a vulnerable draft standard and a practical exploit against deployed systems. Treating those as the same thing can create unnecessary market stress and poor operational decisions.</p>
+        <p>Crypto platforms still need a credible upgrade path. Key management, signature schemes, wallet support and governance determine whether a network can migrate if a material cryptographic risk emerges.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Independent cryptographers&#x27; assessment of the scope and reproducibility of new AI-assisted results.</li>
+          <li>Whether protocol teams publish post-quantum migration options and activation processes.</li>
+          <li>How exchanges and custodians communicate the difference between research risk and customer-asset risk.</li>
+        </ul>
+      </article>
+      <article id="bitcoin-rebound-rates-liquidity">
+        <p class="story-number">Story 4</p>
+        <h2>Bitcoin&#x27;s rebound still leaves the market sensitive to rates, liquidity and leverage</h2>
+        <p class="source-line">CoinDesk &middot; December 1, 2026 &middot; <a href="https://www.coindesk.com/tech/2026/12/01/live-updates-bitcoin-bounces-after-disastrous-november" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Live updates: Bitcoin rises to $60,000 in tepid bounce after November tumble</em></p>
+
+        <h3>The story</h3>
+        <p>CoinDesk reported that bitcoin rose back above $60,000 after a sharp November decline, while crypto-linked equities moved more strongly. The report also noted a jump in U.S. Treasury yields and a stronger dollar, underscoring that the rebound was occurring alongside a broader repricing of risk assets.</p>
+        <p>A short-term recovery does not settle the larger question of positioning. Bitcoin&#x27;s market can be affected by spot demand, exchange-traded fund flows, derivatives leverage and the same interest-rate expectations that influence technology shares.</p>
+
+        <h3>Why it matters</h3>
+        <p>For investors and operators, price is only one signal. Liquidity depth, funding conditions and the ability of large holders to redeem or hedge exposure shape how resilient a move is when volatility returns.</p>
+        <p>The macro link matters for business planning. A higher cost of capital can affect both speculative demand and the financing conditions for exchanges, miners and infrastructure providers.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>U.S. jobs data and the next Federal Reserve decision for changes in rate expectations.</li>
+          <li>Spot bitcoin exchange-traded fund flows and whether demand is broad or concentrated.</li>
+          <li>Perpetual-futures funding rates, open interest and spot-market order-book depth.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">vulnerability triage</span> - 漏洞分级和处置排序</li>
+        <li><span class="term">exploitability</span> - 漏洞在实际环境中可被利用的可能性</li>
+        <li><span class="term">attack surface</span> - 系统可能被攻击的入口集合</li>
+        <li><span class="term">remediation time</span> - 从发现问题到修复的时间</li>
+        <li><span class="term">human-in-the-loop</span> - 人工参与审批的控制机制</li>
+        <li><span class="term">audit trail</span> - 可追溯的操作记录</li>
+        <li><span class="term">inference cost</span> - 模型每次生成或处理请求的成本</li>
+        <li><span class="term">disaggregated inference</span> - 把推理任务拆分到不同硬件或服务执行的架构</li>
+        <li><span class="term">prefill</span> - 处理输入提示词和上下文的推理阶段</li>
+        <li><span class="term">decode</span> - 逐个生成输出 token 的推理阶段</li>
+        <li><span class="term">key-value (KV) cache</span> - 保存上下文计算结果以加速后续生成的缓存</li>
+        <li><span class="term">post-quantum cryptography (PQC)</span> - 后量子密码学</li>
+        <li><span class="term">cryptographic migration</span> - 密码算法迁移</li>
+        <li><span class="term">signature scheme</span> - 数字签名方案</li>
+        <li><span class="term">custody risk</span> - 托管风险</li>
+        <li><span class="term">exchange-traded fund (ETF)</span> - 交易所交易基金</li>
+        <li><span class="term">liquidity premium</span> - 流动性溢价</li>
+        <li><span class="term">perpetual futures</span> - 永续期货合约</li>
+        <li><span class="term">funding rate</span> - 永续合约多空双方定期支付的资金费率</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>The AI opportunity is shifting from model access to operational design. The winners will connect capable models to evidence, permissions, testing and accountable human review while controlling inference cost.</p>
+        <p>Crypto&#x27;s next resilience test is as much about communication and market plumbing as cryptography. Clear distinctions between research risk and deployed risk, plus liquid and well-governed market infrastructure, matter when headlines and macro conditions collide.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
