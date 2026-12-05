@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="AI infrastructure capital is concentrating around inference capacity, semiconductor supply and revenue conversion, while bitcoin&#x27;s selloff shows why crypto security planning and market-liquidity controls must be handled separately." />
+    <title>December 5, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 5, 2026</h1>
+        <p class="headline">AI&#x27;s Buildout Meets a Harder Capital Test, While Crypto Separates Security Planning From Market Stress</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-05.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>The AI investment cycle is moving from a race to reserve capacity into a tougher question: can new data-center and inference spending produce durable, measurable demand? A reported $3 billion funding round for Baseten, a large Arizona expansion by TSMC and reports on OpenAI revenue all put that execution test in focus.</p>
+        <p>Crypto&#x27;s sharp selloff is a different kind of stress test. The immediate market move followed anxiety about future cryptographic risk, but operators still need to distinguish a long-run migration program from short-run leverage, liquidity and custody risk.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#baseten-inference-capital">1. Baseten&#x27;s reported $3 billion round puts inference economics at the center of AI infrastructure funding</a></li>
+        <li><a href="#tsmc-arizona-capex">2. TSMC&#x27;s reported Arizona expansion highlights the supply-chain bottleneck behind AI capacity plans</a></li>
+        <li><a href="#openai-revenue-capex-test">3. Reported OpenAI revenue puts the AI buildout&#x27;s conversion from usage to cash flow under a microscope</a></li>
+        <li><a href="#bitcoin-security-liquidity">4. Bitcoin&#x27;s slide shows why long-term cryptography planning and immediate liquidity risk should not be conflated</a></li>
+      </ol>
+
+      <article id="baseten-inference-capital">
+        <p class="story-number">Story 1</p>
+        <h2>Baseten&#x27;s reported $3 billion round puts inference economics at the center of AI infrastructure funding</h2>
+        <p class="source-line">TechCrunch &middot; December 4, 2026 &middot; <a href="https://techcrunch.com/2026/12/04/inference-startup-baseten-raises-3b-at-30b-valuation/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Inference startup Baseten raises $3B at $30B valuation</em></p>
+
+        <h3>The story</h3>
+        <p>TechCrunch reported that Baseten raised $3 billion at a $30 billion valuation. The company provides infrastructure used to run models in production, a layer where customers care about latency, reliability, model choice and the cost of serving each request rather than only the quality of a frontier model.</p>
+        <p>The round is another sign that capital is following the operational layer of AI. Training gets attention, but recurring value may be built in the systems that route requests, reserve compute, operate fleets and help customers control inference cost as usage grows.</p>
+
+        <h3>Why it matters</h3>
+        <p>Inference capacity is not a generic commodity. Utilization, workload shape, networking, model optimization and service-level commitments can produce very different unit economics from the same nominal hardware base.</p>
+        <p>A high private valuation raises the execution bar. Investors will look for evidence of durable institutional distribution, increasing utilization and gross-margin improvement rather than just booked hardware capacity.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether customers sign multi-year capacity commitments or retain flexibility through usage-based contracts.</li>
+          <li>How inference providers disclose utilization, contribution margin and exposure to a small number of model suppliers.</li>
+          <li>Whether model routing shifts workloads toward cheaper models without weakening application quality.</li>
+        </ul>
+      </article>
+      <article id="tsmc-arizona-capex">
+        <p class="story-number">Story 2</p>
+        <h2>TSMC&#x27;s reported Arizona expansion highlights the supply-chain bottleneck behind AI capacity plans</h2>
+        <p class="source-line">TechCrunch &middot; December 5, 2026 &middot; <a href="https://techcrunch.com/2026/12/05/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>TSMC adds $100B to Arizona factory because everyone is thirsty for chips</em></p>
+
+        <h3>The story</h3>
+        <p>TechCrunch reported that TSMC is adding $100 billion to its Arizona manufacturing investment. Advanced-chip capacity takes years to plan and build, so the announcement matters as a signal about where the industry expects demand for leading-edge semiconductors to remain concentrated.</p>
+        <p>A fab investment is not a simple bet on one AI product cycle. It also requires a local ecosystem of suppliers, skilled labor, power, water, packaging and customers willing to make long-term commitments. Those dependencies can determine whether announced capacity turns into useful output on schedule.</p>
+
+        <h3>Why it matters</h3>
+        <p>AI infrastructure returns depend on the full supply chain. A shortage in advanced packaging, power equipment or networking can delay revenue even when demand for accelerators is strong.</p>
+        <p>Geographic diversification may reduce certain concentration risks, but it adds capital expenditure and execution risk. Buyers should separate announced investment from qualified, shippable volume.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Construction milestones and the timing of production qualification.</li>
+          <li>Advanced-packaging availability and customer prepayments or long-term supply agreements.</li>
+          <li>Whether power, water and skilled-labor constraints affect the construction timetable.</li>
+        </ul>
+      </article>
+      <article id="openai-revenue-capex-test">
+        <p class="story-number">Story 3</p>
+        <h2>Reported OpenAI revenue puts the AI buildout&#x27;s conversion from usage to cash flow under a microscope</h2>
+        <p class="source-line">TechCrunch &middot; December 5, 2026 &middot; <a href="https://techcrunch.com/2026/12/05/openais-annualized-revenue-reportedly-hovers-at-50b/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>OpenAI&#x27;s annualized revenue reportedly hovers at $50B</em></p>
+
+        <h3>The story</h3>
+        <p>TechCrunch reported that OpenAI&#x27;s annualized revenue is around $50 billion. Annualized revenue is a run-rate measure, not audited full-year revenue, but it is closely watched because AI companies are committing substantial capital to models, data centers and distribution before the economics of that capacity are fully settled.</p>
+        <p>The key business question is not whether demand exists. It is whether pricing, customer retention and inference efficiency improve fast enough to support the capital expenditure needed for the next generation of models and infrastructure.</p>
+
+        <h3>Why it matters</h3>
+        <p>Revenue run rate can grow faster than cash generation. Analysts need to compare it with customer concentration, contract duration, service costs and the cost of acquiring or reserving compute.</p>
+        <p>For enterprise buyers, model routing and workload design are now procurement tools. A company can reduce inference cost by matching each task to an appropriate model instead of using the most capable model by default.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether reported growth is accompanied by disclosures on enterprise retention and margins.</li>
+          <li>New pricing or capacity-commitment structures for large customers.</li>
+          <li>How much of rising demand is absorbed through efficiency gains versus more capital expenditure.</li>
+        </ul>
+      </article>
+      <article id="bitcoin-security-liquidity">
+        <p class="story-number">Story 4</p>
+        <h2>Bitcoin&#x27;s slide shows why long-term cryptography planning and immediate liquidity risk should not be conflated</h2>
+        <p class="source-line">Associated Press &middot; December 4, 2026 &middot; <a href="https://apnews.com/article/27811f66e81c3ed966f9b9dcf3a27bcd" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies</em></p>
+
+        <h3>The story</h3>
+        <p>The Associated Press reported that bitcoin fell below $50,000 as concerns about advances in AI and cryptography spread through crypto markets. The government statement cited by the report said the developments did not present an immediate and widespread threat to existing cryptography, even as the market repriced the longer-term uncertainty.</p>
+        <p>That distinction matters. Migration to post-quantum cryptography is a multi-year engineering and governance problem. A fast selloff is a market-structure event driven by leverage, derivative positioning, order-book depth and the availability of reliable custody and settlement during volatility.</p>
+
+        <h3>Why it matters</h3>
+        <p>A technical warning can become a liquidity event before there is a demonstrated protocol failure. Treasury teams and fiduciaries need separate plans for technical migration, collateral management and redemption pressure.</p>
+        <p>Crypto markets are increasingly connected to institutional distribution through funds and custodians. That makes transparency around custody risk, redemption mechanisms and liquidity providers more important when price discovery becomes disorderly.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether spot-market depth and derivatives funding stabilize after the move.</li>
+          <li>Concrete post-quantum proposals from protocol, wallet and custody developers.</li>
+          <li>Fund flows, redemption activity and any signs of stress at key custodians or exchanges.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">inference cost</span> - 模型在实际运行中处理一次请求所产生的成本</li>
+        <li><span class="term">model routing</span> - 按任务把请求分配给不同模型以平衡质量、速度和成本</li>
+        <li><span class="term">unit economics</span> - 单个产品或服务单位的收入、成本和利润结构</li>
+        <li><span class="term">capacity commitment</span> - 客户或供应商预先承诺购买或提供一定计算能力的协议</li>
+        <li><span class="term">utilization rate</span> - 已投入资源被实际使用的比例</li>
+        <li><span class="term">contribution margin</span> - 扣除直接可变成本后可用于覆盖固定成本和利润的收入比例</li>
+        <li><span class="term">institutional distribution</span> - 通过企业、基金、银行或大型平台触达客户的渠道能力</li>
+        <li><span class="term">annualized revenue</span> - 把当前期间收入换算为全年运行速度的指标</li>
+        <li><span class="term">capital expenditure (capex)</span> - 用于厂房、设备和长期基础设施的资本性支出</li>
+        <li><span class="term">supply-chain bottleneck</span> - 供应链中限制整体产出或交付速度的关键短缺环节</li>
+        <li><span class="term">advanced packaging</span> - 将芯片进行高密度互连和封装以提升性能的制造环节</li>
+        <li><span class="term">production qualification</span> - 验证工厂、设备或产品能够稳定达到量产标准的过程</li>
+        <li><span class="term">post-quantum cryptography (PQC)</span> - 抵抗未来量子计算攻击的密码学方法</li>
+        <li><span class="term">cryptographic agility</span> - 能够快速更换或升级密码算法的能力</li>
+        <li><span class="term">custody risk</span> - 资产保管方失误、失窃或无法交付资产的风险</li>
+        <li><span class="term">redemption mechanism</span> - 投资者赎回份额或资产时的处理和结算安排</li>
+        <li><span class="term">liquidity premium</span> - 投资者为持有更易交易资产所愿意支付的额外价格</li>
+        <li><span class="term">open interest</span> - 尚未平仓的期货或期权合约总量</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>AI&#x27;s next market test is conversion: whether spending on chips, data centers and serving capacity produces recurring demand and improving unit economics. The durable signals will be utilization, contract quality, margins and qualified supply, not only headline investment totals.</p>
+        <p>Crypto&#x27;s next test is separation of concerns. Long-term resilience requires cryptographic agility and credible migration paths; short-term resilience requires sound custody, redemption and liquidity controls when a risk headline triggers a rapid repricing.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
