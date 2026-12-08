@@ -2146,5 +2146,17 @@
     "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
     "published_at": "2026-12-07T18:37:57+00:00",
     "sent_at": "2026-12-07T20:00:52.330629+00:00"
+  },
+  {
+    "key": "0b3757f8bfe718fa6bda",
+    "headline": "A data center trade group set new standards for companies",
+    "story": "The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The coalition includes Amazon Web Services, Google, Microsoft, Meta, Anthropic, OpenAI, CoreWeave and other companies that have now […]",
+    "keywords": "AI (artificial intelligence) | data center capacity",
+    "category": "AI",
+    "importance_score": "9",
+    "publication": "The Verge",
+    "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards",
+    "published_at": "2026-12-08T18:46:52+00:00",
+    "sent_at": "2026-12-08T19:16:47.309119+00:00"
   }
 ]
