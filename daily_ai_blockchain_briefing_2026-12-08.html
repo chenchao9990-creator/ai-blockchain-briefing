@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="AI companies back interoperable agent context, Nvidia&#x27;s China disclosures put supply-chain controls in focus, Bitcoin developers propose a safer spending path, and crypto markets separate migration work from leverage stress." />
+    <title>December 8, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 8, 2026</h1>
+        <p class="headline">AI Agents Move Toward Portable Context as Chip Controls and Crypto Security Turn Into Operating Tests</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-08.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>Four large technology companies are backing a shared approach to moving skills and instructions between AI agents. The proposal is early, but it puts interoperability, governance and switching costs at the center of enterprise agent adoption.</p>
+        <p>At the same time, Nvidia&#x27;s China-related disclosures and Bitcoin&#x27;s proposed security upgrade show a common pattern: technical capability now has to be paired with traceability, migration plans and credible controls.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#interoperable-agent-context">1. The new agent-context group makes portability a practical enterprise issue</a></li>
+        <li><a href="#nvidia-china-controls">2. Nvidia&#x27;s China disclosure puts post-shipment verification in the spotlight</a></li>
+        <li><a href="#bitcoin-security-upgrade">3. Bitcoin developers sketch a migration path that separates safer spending from forced seizure</a></li>
+        <li><a href="#crypto-market-plumbing">4. Bitcoin&#x27;s rebound leaves the market with two separate jobs: stabilize liquidity and plan the upgrade</a></li>
+      </ol>
+
+      <article id="interoperable-agent-context">
+        <p class="story-number">Story 1</p>
+        <h2>The new agent-context group makes portability a practical enterprise issue</h2>
+        <p class="source-line">The Verge &middot; December 7, 2026 &middot; <a href="https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Nvidia, Microsoft, and OpenAI team up to connect AI agents</em></p>
+
+        <h3>The story</h3>
+        <p>OpenAI, Nvidia, Microsoft and Notion said they will support and extend standards that let AI agents share skills, plugins and instructions across platforms. The Interoperable Context effort recognizes existing approaches, including the Model Context Protocol and AGENTS.md, while leaving room for new specifications as products develop.</p>
+        <p>The promise is not that every user memory becomes portable. The more immediate goal is to make workflows, tools and business context less tied to a single agent vendor, so a company can add or replace an agent without rebuilding everything from zero.</p>
+
+        <h3>Why it matters</h3>
+        <p>For enterprises, interoperability can lower switching costs and reduce duplicated integration work. It can also make multi-vendor agent systems more feasible, provided identity, permissions and audit trails travel with the work.</p>
+        <p>A shared format does not remove governance work. Context that crosses platforms needs clear data classification, access controls and a record of which agent used which tool and source.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether the group publishes a technical specification, conformance tests and a clear governance process.</li>
+          <li>How the standards distinguish portable workflows from private memory, credentials and sensitive customer data.</li>
+          <li>Adoption by enterprise software vendors beyond the initial backers.</li>
+        </ul>
+      </article>
+      <article id="nvidia-china-controls">
+        <p class="story-number">Story 2</p>
+        <h2>Nvidia&#x27;s China disclosure puts post-shipment verification in the spotlight</h2>
+        <p class="source-line">Associated Press &middot; December 7, 2026 &middot; <a href="https://apnews.com/article/61bd6158b61db4a93d3865bf7333578f" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Nvidia agreed to &#x27;non public&#x27; conditions with China to get key technology, testimony shows</em></p>
+
+        <h3>The story</h3>
+        <p>Associated Press reported that testimony from Nvidia&#x27;s top lawyer described non-public conditions attached to Chinese approval of Nvidia&#x27;s Mellanox acquisition. The report also said Nvidia began post-shipment verification checks last year after questions about whether restricted chips had been diverted through intermediaries.</p>
+        <p>The facts reported do not establish wrongdoing by a particular customer. They do show why AI-chip supply chains have become a compliance and evidence problem: a product can move through distributors, server makers, cloud operators and end users before its ultimate use is visible.</p>
+
+        <h3>Why it matters</h3>
+        <p>Export-control compliance now affects supply assurance and financial risk, not just legal teams. Sellers need credible end-use checks; buyers need to show that ownership, deployment and access are consistent with contract and regulatory requirements.</p>
+        <p>Verification also has a commercial cost. More audit rights, reporting obligations and delivery restrictions can slow deployment, but weak traceability can expose every participant to a much larger disruption later.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Any official disclosure on the scope and remediation of Nvidia&#x27;s shipment-verification program.</li>
+          <li>Whether cloud and server suppliers add stronger end-use evidence to customer contracts.</li>
+          <li>New U.S. or allied rules that turn traceability into a condition of advanced-chip access.</li>
+        </ul>
+      </article>
+      <article id="bitcoin-security-upgrade">
+        <p class="story-number">Story 3</p>
+        <h2>Bitcoin developers sketch a migration path that separates safer spending from forced seizure</h2>
+        <p class="source-line">CoinDesk &middot; December 7, 2026 &middot; <a href="https://www.coindesk.com/business/2026/12/07/bitcoin-developers-propose-new-security-upgrade-as-cryptography-fears-rock-markets" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Bitcoin developers propose new security upgrade as cryptography fears rock markets</em></p>
+
+        <h3>The story</h3>
+        <p>A group of Bitcoin developers proposed a new output design with two spending paths: a hash-based signature route and a larger elliptic-curve route that could later be disabled if compromised, CoinDesk reported. The proposal does not take a position on freezing or burning coins thought to be more exposed.</p>
+        <p>This is a proposal, not a deployed protocol change. Its value is that it frames migration as an opt-in operational process: wallets and users would need a safe path to move funds, and the network would still have to debate, implement and adopt the upgrade.</p>
+
+        <h3>Why it matters</h3>
+        <p>Cryptographic migration is a coordination problem. A technically sound signature scheme is not enough unless custodians, wallet providers, exchanges and users can move assets without making them unspendable.</p>
+        <p>Keeping a migration route separate from a decision to seize old coins matters for governance. It gives holders an incentive and ability to upgrade before the network confronts harder questions about abandoned or exposed funds.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Technical review of signature size, wallet compatibility and the proposed trigger for disabling the second path.</li>
+          <li>Whether major custody and wallet providers publish migration roadmaps and test environments.</li>
+          <li>How Bitcoin&#x27;s developer and user communities handle the status of older, potentially vulnerable coins.</li>
+        </ul>
+      </article>
+      <article id="crypto-market-plumbing">
+        <p class="story-number">Story 4</p>
+        <h2>Bitcoin&#x27;s rebound leaves the market with two separate jobs: stabilize liquidity and plan the upgrade</h2>
+        <p class="source-line">CoinDesk &middot; December 7, 2026 &middot; <a href="https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Bitcoin rebounds from lowest since 2024 as encryption fears ease before FOMC decision</em></p>
+
+        <h3>The story</h3>
+        <p>Bitcoin rebounded from a weekend low near $40,800 after AI firms said the reported cryptographic weaknesses were not an immediate threat, CoinDesk reported. The report described a market still shaped by large fund outflows, negative funding and a recent liquidation cascade rather than evidence of a demonstrated attack on Bitcoin.</p>
+        <p>The security proposal and the market move should be treated as different time horizons. One is a long engineering and governance project. The other is an immediate test of collateral, derivatives positioning, order-book depth and the ability of custodians and funds to meet redemptions.</p>
+
+        <h3>Why it matters</h3>
+        <p>Conflating technical migration with a protocol failure can lead to forced sales or poor treasury decisions. Risk teams need a market-stress playbook alongside a separate inventory of cryptographic dependencies.</p>
+        <p>For institutional users, the practical questions are custody arrangements, redemption mechanics, leverage limits and counterparty concentration, especially when sentiment changes faster than operational facts.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Spot ETF flows, exchange liquidity and derivatives open interest after the rebound.</li>
+          <li>Signals of stress or resilience at custodians, stablecoin issuers and major trading venues.</li>
+          <li>Concrete adoption work on wallet and custody migration rather than headline-driven price moves.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">agent interoperability</span> - 不同 AI 智能体之间能够共享工具、任务和上下文的能力</li>
+        <li><span class="term">context portability</span> - 将工作流程、指令或相关上下文迁移到另一平台的能力</li>
+        <li><span class="term">Model Context Protocol (MCP)</span> - 用于让 AI 应用连接外部工具和数据源的开放协议</li>
+        <li><span class="term">conformance testing</span> - 验证产品是否满足一套技术标准和兼容性要求的测试</li>
+        <li><span class="term">identity federation</span> - 让不同系统相互认可用户或服务身份的机制</li>
+        <li><span class="term">least-privilege access</span> - 只授予完成任务所必需最小权限的安全原则</li>
+        <li><span class="term">audit trail</span> - 记录操作、访问和决策以便事后审查的证据链</li>
+        <li><span class="term">switching cost</span> - 更换供应商、平台或技术方案所需承担的时间和经济成本</li>
+        <li><span class="term">export control</span> - 政府对敏感商品、软件或技术跨境转移施加的限制</li>
+        <li><span class="term">end-use verification</span> - 核实受控产品最终用户和最终用途是否合规的程序</li>
+        <li><span class="term">supply-chain traceability</span> - 追踪产品、组件和所有权在供应链中流向的能力</li>
+        <li><span class="term">post-quantum cryptography (PQC)</span> - 抵抗未来量子计算攻击的密码学方法</li>
+        <li><span class="term">cryptographic agility</span> - 能够快速更换或升级密码算法的能力</li>
+        <li><span class="term">hash-based signature</span> - 安全性主要建立在哈希函数上的数字签名方法</li>
+        <li><span class="term">key rollover</span> - 将系统从旧密钥平稳切换到新密钥的过程</li>
+        <li><span class="term">custody risk</span> - 资产保管方失误、失窃或无法交付资产的风险</li>
+        <li><span class="term">redemption mechanism</span> - 投资者赎回份额或资产时的处理和结算安排</li>
+        <li><span class="term">open interest</span> - 尚未平仓的期货或期权合约总量</li>
+        <li><span class="term">liquidity premium</span> - 投资者为持有更易交易资产所愿意支付的额外价格</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>The next stage of AI agents is less about a single model and more about portable, controlled workflows. The winners will make it easier to change tools without weakening security, permissions or accountability.</p>
+        <p>Across chips and crypto, the durable lesson is operational: traceable delivery, upgrade paths and liquidity controls matter as much as the headline technology. Markets can reprice in hours, but resilient infrastructure is built through evidence and execution.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
