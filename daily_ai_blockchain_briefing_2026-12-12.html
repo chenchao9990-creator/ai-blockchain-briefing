@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Anthropic and OpenAI urge stronger cryptography, Nvidia proposes retained ownership of overseas AI systems, crypto tracks the AI risk-off move, and European supervisors highlight stablecoin concentration." />
+    <title>December 12, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 12, 2026</h1>
+        <p class="headline">AI Security Becomes an Infrastructure Question as Compute Controls and Stablecoin Concentration Move Into View</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-12.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>The latest AI-security discussion is not only about models. Anthropic and OpenAI have called for a faster transition to stronger cryptography, while Nvidia is proposing to retain ownership and track the location of advanced systems supplied to regional cloud providers. Both moves put operational controls around valuable computing capability.</p>
+        <p>Digital-asset markets are living with the same combination of infrastructure risk and market sensitivity. Bitcoin fell again as the AI-led equity selloff spread, while a new European Banking Authority report shows that stablecoin growth remains highly concentrated in dollar products, issuers and technical infrastructure.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#cryptography-migration">1. Anthropic and OpenAI shift the cryptography conversation from discovery to migration</a></li>
+        <li><a href="#nvidia-compute-custody">2. Nvidia proposes a custody-style model for overseas AI systems</a></li>
+        <li><a href="#ai-risk-off-crypto">3. The AI risk-off trade reaches crypto as investors reassess growth and rates</a></li>
+        <li><a href="#eba-stablecoin-concentration">4. Europe&#x27;s stablecoin report puts concentration and reserves ahead of headline growth</a></li>
+      </ol>
+
+      <article id="cryptography-migration">
+        <p class="story-number">Story 1</p>
+        <h2>Anthropic and OpenAI shift the cryptography conversation from discovery to migration</h2>
+        <p class="source-line">Anthropic and OpenAI &middot; December 5, 2026 &middot; <a href="https://www.anthropic.com/news/joint-statement-cryptography" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Joint statement on recent advances in cryptography</em></p>
+
+        <h3>The story</h3>
+        <p>Anthropic and OpenAI said recent AI-enabled cryptography research reinforces the need to move to more resilient security standards. Their joint statement said the work does not mean widely used encryption has suddenly failed, but argued that organizations should accelerate migration planning rather than wait for a clear emergency.</p>
+        <p>That framing matters because cryptographic transitions take years. Systems must inventory where algorithms are used, replace them in software and hardware, test compatibility, and manage the new keys and certificates across suppliers and customers.</p>
+
+        <h3>Why it matters</h3>
+        <p>For executives, this is a resilience and capital-allocation issue, not only a technical research story. The cost comes from changing legacy systems before the risk is certain, while the cost of delay can be a difficult and disorderly replacement after a weakness becomes practical.</p>
+        <p>The same concern reaches crypto, payments and identity systems because digital ownership depends on signatures and key management. A credible upgrade path matters more than a one-day market reaction.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether standards bodies and large cloud providers publish more concrete migration timelines.</li>
+          <li>How firms prioritize long-lived sensitive data versus systems that can be updated quickly.</li>
+          <li>Whether security disclosures distinguish demonstrated research results from exploitable real-world attacks.</li>
+        </ul>
+      </article>
+      <article id="nvidia-compute-custody">
+        <p class="story-number">Story 2</p>
+        <h2>Nvidia proposes a custody-style model for overseas AI systems</h2>
+        <p class="source-line">Axios &middot; December 10, 2026 &middot; <a href="https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Jensen Huang unveils sweeping plan to combat Nvidia chip diversion</em></p>
+
+        <h3>The story</h3>
+        <p>Nvidia CEO Jensen Huang said the company plans to retain ownership of its newest AI systems supplied to regional cloud providers and to track those systems, according to Axios. The proposal follows scrutiny of whether advanced computing equipment was diverted to unauthorized users or locations.</p>
+        <p>The shift is larger than a sales-policy change. It would move part of the control model from a one-time hardware transaction toward an ongoing relationship in which the manufacturer can verify location, end users and system configuration.</p>
+
+        <h3>Why it matters</h3>
+        <p>Export controls are difficult to enforce when chips can be resold, reconfigured or used remotely through cloud capacity. Continuous asset control could reduce that gap, but it creates new obligations for monitoring, contracts, inspections and data handling.</p>
+        <p>For cloud providers, the commercial consequence may be a trade-off between access to leading systems and less operational independence. For customers, compute availability may increasingly depend on compliance evidence as well as price and performance.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>The contractual terms for ownership, physical inspection and customer disclosure.</li>
+          <li>Whether policymakers accept vendor tracking as a complement to formal export-control enforcement.</li>
+          <li>How this model affects financing, depreciation and service-level commitments for cloud infrastructure.</li>
+        </ul>
+      </article>
+      <article id="ai-risk-off-crypto">
+        <p class="story-number">Story 3</p>
+        <h2>The AI risk-off trade reaches crypto as investors reassess growth and rates</h2>
+        <p class="source-line">CoinDesk &middot; December 11, 2026 &middot; <a href="https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks</em></p>
+
+        <h3>The story</h3>
+        <p>Bitcoin fell to just under $46,700 in Asian trading on December 11, according to CoinDesk, as a selloff in technology stocks spread through Asian markets. The report linked the move to renewed doubts about the AI investment boom and expectations for further Federal Reserve tightening.</p>
+        <p>A daily price move does not establish a permanent relationship between AI equities and crypto. It does show that highly valued technology and digital assets can be financed by the same risk appetite, so a shift in rates or growth expectations can pressure both at once.</p>
+
+        <h3>Why it matters</h3>
+        <p>Investors should separate a technology thesis from portfolio construction. Assets may have different long-term use cases but still share liquidity, leverage and macro sensitivity during a risk-off episode.</p>
+        <p>For companies exposed to token treasuries, mining, exchanges or AI infrastructure, cross-asset volatility can affect financing terms, collateral values and the credibility of forward investment plans.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether the selloff is accompanied by persistent ETF outflows or forced liquidations rather than ordinary spot selling.</li>
+          <li>The path of interest-rate expectations and whether technology earnings support the current level of AI capital expenditure.</li>
+          <li>Changes in market depth and funding rates, which can reveal stress before headline prices do.</li>
+        </ul>
+      </article>
+      <article id="eba-stablecoin-concentration">
+        <p class="story-number">Story 4</p>
+        <h2>Europe&#x27;s stablecoin report puts concentration and reserves ahead of headline growth</h2>
+        <p class="source-line">European Banking Authority &middot; December 1, 2026 &middot; <a href="https://www.eba.europa.eu/publications-and-media/press-releases/eba-report-highlights-rapid-stablecoin-market-growth-market-concentration-and-need-enhanced-scrutiny" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>EBA report highlights rapid stablecoin market growth, market concentration and need for enhanced scrutiny</em></p>
+
+        <h3>The story</h3>
+        <p>The European Banking Authority said global stablecoin market capitalization exceeded $305 billion in September 2026, more than 50% above end-2024. Its report emphasizes that activity remains concentrated in dollar-denominated products, a limited number of issuers and a small set of key infrastructures.</p>
+        <p>In the European Union, the EBA said USDC represented more than 95% of observable electronic-money-token market capitalization. It flagged reserve arrangements, data quality, critical-service-provider dependencies and cross-border liquidity transmission as areas needing closer monitoring.</p>
+
+        <h3>Why it matters</h3>
+        <p>Growth alone does not equal resilience. A concentrated market can be efficient in calm conditions but can transmit an issuer, infrastructure or redemption problem more quickly when participants rely on the same instrument and liquidity channels.</p>
+        <p>The report does not create new rules, but it clarifies the supervisory lens for banks, issuers and platforms: reserve quality, redemption mechanisms and operational dependencies are central to whether stablecoins can become durable payment or settlement infrastructure.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether euro-denominated products gain meaningful transactional use rather than only more issuers.</li>
+          <li>How supervisors obtain comparable data on circulation, reserves, redemptions and cross-border flows.</li>
+          <li>The practical effect of significant-token supervision on USDC and competing issuers under MiCA.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">cryptographic agility</span> - 系统能够较容易地更换密码算法、密钥长度和安全协议的能力</li>
+        <li><span class="term">post-quantum cryptography (PQC)</span> - 设计为抵抗量子计算攻击的密码学方法</li>
+        <li><span class="term">public-key infrastructure (PKI)</span> - 用于管理数字证书、公钥和身份信任关系的基础设施</li>
+        <li><span class="term">key rotation</span> - 定期或在风险事件后更换加密密钥的安全操作</li>
+        <li><span class="term">attack surface</span> - 系统中可能被攻击者利用的全部入口、接口和弱点范围</li>
+        <li><span class="term">compute governance</span> - 对计算资源的获取、使用、监控和合规责任进行管理的制度</li>
+        <li><span class="term">end-use verification</span> - 核实受控产品或技术最终由谁、在何处及如何使用的程序</li>
+        <li><span class="term">asset tracking</span> - 持续记录实物或数字资产的位置、状态和控制权的机制</li>
+        <li><span class="term">export control</span> - 政府限制敏感商品、软件或技术向特定目的地或用户转移的制度</li>
+        <li><span class="term">capital expenditure (capex)</span> - 企业为长期资产如数据中心、服务器或设备投入的资金支出</li>
+        <li><span class="term">risk-off</span> - 投资者减少高波动或高风险资产配置并转向更防御性资产的市场状态</li>
+        <li><span class="term">liquidity premium</span> - 投资者因资产更容易交易或更容易变现而愿意支付的额外价格</li>
+        <li><span class="term">electronic money token (EMT)</span> - 在欧盟 MiCA 规则下以单一官方货币为价值参照的稳定币类别</li>
+        <li><span class="term">reserve arrangement</span> - 支持稳定币价值和赎回承诺的资产配置、保管和管理安排</li>
+        <li><span class="term">redemption mechanism</span> - 持有人把代币按约定价值兑换为法定货币或其他资产的流程</li>
+        <li><span class="term">concentration risk</span> - 过度依赖少数发行人、服务商、资产或市场参与者所带来的风险</li>
+        <li><span class="term">operational resilience</span> - 组织在故障、攻击或压力情景下持续提供关键服务并恢复的能力</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>The AI economy is developing a more visible control layer around powerful infrastructure. Security migration, asset tracking and end-use verification all turn technical capability into an operating-governance question.</p>
+        <p>Crypto is facing an equivalent infrastructure test. The important signals are not only price and market size, but also whether reserves, redemption paths, liquidity and key dependencies hold up when risk appetite changes.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
