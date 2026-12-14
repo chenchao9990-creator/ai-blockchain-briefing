@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="OpenAI publishes mathematics preprints and formalization work, AI-assisted attacks sharpen public-sector resilience, post-quantum migration becomes a business issue, and the EU gathers evidence for its MiCA review." />
+    <title>December 14, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 14, 2026</h1>
+        <p class="headline">Verification, Migration and Operational Resilience Become the Common Test for AI and Digital Assets</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-14.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>The most useful signal this morning is that capability claims are turning into verification problems. OpenAI has placed a set of mathematics preprints and supporting Lean files in public view, but the repository itself distinguishes between formalized work and claims still awaiting expert scrutiny. That is a healthier pattern for reading ambitious AI results: inspect the evidence trail, not only the announcement.</p>
+        <p>The same discipline is appearing in security and crypto. Public systems are responding to AI-assisted intrusion risk, while governments and technology companies are accelerating planning for post-quantum cryptography. Digital-asset markets are learning that a migration plan, custody design and operational resilience can matter as much as the ledger itself.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#openai-math-evidence">1. OpenAI&#x27;s mathematics release makes reproducibility part of the capability claim</a></li>
+        <li><a href="#agentic-cyber-resilience">2. AI-assisted attacks move resilience from a security team concern to an operating requirement</a></li>
+        <li><a href="#post-quantum-migration">3. Post-quantum migration becomes a governance and market-structure question</a></li>
+        <li><a href="#mica-review">4. Europe&#x27;s MiCA review turns market feedback into the next digital-asset policy agenda</a></li>
+      </ol>
+
+      <article id="openai-math-evidence">
+        <p class="story-number">Story 1</p>
+        <h2>OpenAI&#x27;s mathematics release makes reproducibility part of the capability claim</h2>
+        <p class="source-line">OpenAI &middot; December 12, 2026 &middot; <a href="https://github.com/openai/math/blob/main/history.md" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>OpenAI Math: history and December 12, 2026 preprints</em></p>
+
+        <h3>The story</h3>
+        <p>OpenAI added a group of mathematics preprints to its public repository, including work on the extended Riemann hypothesis for Dedekind zeta functions and other long-standing problems. The repository links papers, proof material and Lean files, a formal language used to check parts of mathematical reasoning.</p>
+        <p>The release should not be read as a blanket declaration that every result is settled. The project notes what has been formalized and what remains incomplete, while independent mathematical review has its own timetable. The important event is the publication of an evidence trail that outsiders can inspect.</p>
+
+        <h3>Why it matters</h3>
+        <p>As AI systems produce work in science, engineering and finance, a fluent answer is not enough. Reproducibility, machine-checkable artifacts and independent review can separate a promising result from a decision-ready one.</p>
+        <p>For enterprises, this is a preview of a broader assurance market. Buyers of high-impact AI may increasingly ask for evaluation records, provenance and clear boundaries around what has actually been verified.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Independent mathematicians&#x27; assessment of the assumptions, novelty and completeness of the preprints.</li>
+          <li>Whether formal proof tools become a regular delivery artifact for high-stakes AI research.</li>
+          <li>How labs describe uncertainty when public claims move faster than external review.</li>
+        </ul>
+      </article>
+      <article id="agentic-cyber-resilience">
+        <p class="story-number">Story 2</p>
+        <h2>AI-assisted attacks move resilience from a security team concern to an operating requirement</h2>
+        <p class="source-line">Associated Press &middot; December 10, 2026 &middot; <a href="https://apnews.com/article/dcaa6e2515043c3442e8b0be5e305b6e" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>AI attacks hit at least 17 states&#x27; unemployment systems and 7 take portals offline</em></p>
+
+        <h3>The story</h3>
+        <p>The Associated Press reported that AI-assisted attacks affected unemployment systems in at least 17 U.S. states and led seven states to take online portals offline. The report describes a practical response: limit exposure, investigate unusual activity and restore service only when the risk can be managed.</p>
+        <p>The episode is a reminder that AI changes the speed and scale of common attack steps, such as reconnaissance, credential abuse and tailored social engineering. It does not make every incident autonomous, but it can compress the time defenders have to detect and contain one.</p>
+
+        <h3>Why it matters</h3>
+        <p>Resilience is now an operational metric. Organizations need tested fallbacks for customer service, payments, identity checks and communications when an online channel cannot safely remain open.</p>
+        <p>The economic cost is wider than a breach notice. A short shutdown can delay benefits or transactions, create manual-work backlogs and expose weak dependencies between vendors, identity systems and internal teams.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether agencies disclose common indicators of compromise without helping attackers reproduce them.</li>
+          <li>Adoption of stronger identity controls, transaction monitoring and incident exercises for public-facing portals.</li>
+          <li>How insurers and regulators price the combination of AI-enabled attack volume and service interruption risk.</li>
+        </ul>
+      </article>
+      <article id="post-quantum-migration">
+        <p class="story-number">Story 3</p>
+        <h2>Post-quantum migration becomes a governance and market-structure question</h2>
+        <p class="source-line">Associated Press &middot; December 3, 2026 &middot; <a href="https://apnews.com/article/a3b2a091e71e6ab8c166fe07f1cbe0cf" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Tech companies back US call to upgrade digital security systems as AI fears mount</em></p>
+
+        <h3>The story</h3>
+        <p>Major technology companies backed a U.S. call to adopt newer cryptographic standards as AI capability and quantum-computing concerns intensified. The accompanying official assessment said the advances did not create an immediate, widespread threat, but the direction of travel is clear: migration takes years, so preparation cannot wait for a crisis.</p>
+        <p>The issue reached crypto markets because blockchains, wallets, exchanges and tokenized-asset platforms all depend on cryptographic assumptions. The near-term task is not to declare existing systems broken; it is to identify exposed keys, upgrade paths and the governance needed to execute a transition safely.</p>
+
+        <h3>Why it matters</h3>
+        <p>Cryptographic agility is a balance-sheet and continuity issue. Firms that cannot inventory their algorithms, certificates and dependencies may face a more expensive migration when customers or regulators demand evidence of readiness.</p>
+        <p>For digital assets, security changes must be coordinated across software, custody providers, validators, users and market infrastructure. A technically sound upgrade can still fail if incentives and migration windows are poorly designed.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Post-quantum roadmaps from custody providers, wallet makers and major blockchain communities.</li>
+          <li>How regulators distinguish a prudent migration program from claims of an immediate cryptographic break.</li>
+          <li>Whether tokenized-asset issuers require cryptographic-agility evidence from service providers.</li>
+        </ul>
+      </article>
+      <article id="mica-review">
+        <p class="story-number">Story 4</p>
+        <h2>Europe&#x27;s MiCA review turns market feedback into the next digital-asset policy agenda</h2>
+        <p class="source-line">European Commission &middot; December 9, 2026 &middot; <a href="https://finance.ec.europa.eu/news/commission-publishes-summaries-consultation-feedback-crypto-asset-rules-2026-12-09_en" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Commission publishes summaries of consultation feedback on crypto-asset rules</em></p>
+
+        <h3>The story</h3>
+        <p>The European Commission published summaries of feedback gathered for its review of the Markets in Crypto-Assets Regulation, or MiCA. The consultation covered the rules for offerings and trading, stablecoin-like asset-referenced and e-money tokens, crypto-asset service providers, and areas such as decentralized finance, staking, lending, tokenized deposits and private-law treatment.</p>
+        <p>This is consultation evidence, not a new rule. Its value is that it identifies where the current framework meets a changing market, especially as traditional financial institutions test tokenized products and activities outside the original perimeter grow.</p>
+
+        <h3>Why it matters</h3>
+        <p>Policy reviews shape investment before legislation changes. Firms building European products need to understand which assumptions may be reopened: authorization, disclosures, operational resilience, asset classification and cross-border service design.</p>
+        <p>The consultation also shows why tokenization is not a single regulatory category. A tokenized deposit, security, stablecoin and decentralized lending protocol can use related technology while creating different customer claims and risk channels.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>The Commission&#x27;s next policy proposals and the issues it chooses to prioritize from the feedback.</li>
+          <li>Whether decentralized finance and staking receive more tailored treatment or clearer perimeter tests.</li>
+          <li>How banks and crypto-asset service providers adapt product governance to tokenized deposits and assets.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">formal verification</span> - 用数学逻辑和软件工具检查证明、程序或系统是否满足明确规格的验证方法</li>
+        <li><span class="term">reproducibility</span> - 其他研究者能否用公开方法、数据或材料重复并检验结果的能力</li>
+        <li><span class="term">assurance case</span> - 把证据、论证和控制措施组合起来，以证明系统在特定用途下可被信赖的结构化文件</li>
+        <li><span class="term">provenance</span> - 记录数据、内容、资产或决策的来源、处理过程和权属历史的信息链</li>
+        <li><span class="term">model evaluation</span> - 通过测试和衡量来判断 AI 模型能力、限制、风险与控制有效性的过程</li>
+        <li><span class="term">attack surface</span> - 系统中可能被攻击者利用的入口、接口、权限和依赖关系的总和</li>
+        <li><span class="term">incident response</span> - 发现、遏制、调查、恢复并复盘安全事件的组织流程</li>
+        <li><span class="term">operational resilience</span> - 机构在中断、攻击或严重故障下持续提供关键服务并恢复的能力</li>
+        <li><span class="term">identity assurance</span> - 确认用户、设备或机构身份及其访问权限可信程度的控制体系</li>
+        <li><span class="term">cryptographic agility</span> - 系统能够识别、替换和管理加密算法、密钥和协议而不严重中断服务的能力</li>
+        <li><span class="term">post-quantum cryptography (PQC)</span> - 为抵抗未来量子计算攻击而设计和迁移的加密算法与标准</li>
+        <li><span class="term">key management</span> - 生成、存储、轮换、撤销和恢复加密密钥的制度与技术控制</li>
+        <li><span class="term">migration window</span> - 系统或用户必须完成技术升级、资产转移或合规转换的规定时间段</li>
+        <li><span class="term">Markets in Crypto-Assets Regulation (MiCA)</span> - 欧盟针对加密资产发行人和服务提供商建立统一规则的监管框架</li>
+        <li><span class="term">asset-referenced token (ART)</span> - 价值旨在参考一种或多种资产、权利或资产组合的欧盟加密资产类别</li>
+        <li><span class="term">e-money token (EMT)</span> - 价值旨在参考单一官方货币、并具有电子货币特征的欧盟加密资产类别</li>
+        <li><span class="term">regulatory perimeter</span> - 确定哪些活动、产品或机构受到特定监管规则覆盖的边界</li>
+        <li><span class="term">tokenized deposits</span> - 以数字账本或代币形式记录或转移的银行存款相关权益</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>The durable advantage is moving from a headline to a control: evidence that can be checked, recovery plans that can be exercised, and upgrade paths that can be governed across many counterparties.</p>
+        <p>AI and digital assets increasingly share the same hard problem. Innovation can be fast, but trust depends on verification, cryptographic agility, clear customer claims and operational resilience.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
