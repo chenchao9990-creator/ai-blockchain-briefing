@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="OpenAI retires a self-serve fine-tuning path, AI-compute rules reshape Oracle&#x27;s contracted backlog, SK hynix reportedly plans Japanese packaging capacity, and the SEC proposes a broker-dealer framework for tokenized and crypto assets." />
+    <title>December 15, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 15, 2026</h1>
+        <p class="headline">AI Infrastructure Moves From Capacity Race to Contract Controls, Supply-Chain Design and Market Safeguards</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-15.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>Today&#x27;s signal is that AI expansion is becoming less about announcing capacity and more about the conditions under which capacity can be delivered. OpenAI is changing its self-serve customization path, while Oracle says export-control rules changed the composition of its contracted AI business. Both point to a market where model access and compute are governed products, not just software features.</p>
+        <p>The physical and financial layers are changing at the same time. SK hynix&#x27;s reported Japan plan puts advanced packaging closer to materials and equipment suppliers, and the SEC&#x27;s crypto proposal makes capital, segregation and reconciled records central to any broker-led digital-asset product.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#openai-fine-tuning-transition">1. OpenAI ends new self-serve fine-tuning jobs, pushing customization toward managed workflows</a></li>
+        <li><a href="#oracle-contract-backlog">2. Oracle shows how export controls can reshape AI revenue before a data center is built</a></li>
+        <li><a href="#sk-hynix-japan-packaging">3. SK hynix&#x27;s reported Japan plan puts advanced packaging at the center of the AI supply chain</a></li>
+        <li><a href="#sec-broker-dealer-crypto">4. The SEC proposes to make custody and capital the operating test for broker-led crypto products</a></li>
+      </ol>
+
+      <article id="openai-fine-tuning-transition">
+        <p class="story-number">Story 1</p>
+        <h2>OpenAI ends new self-serve fine-tuning jobs, pushing customization toward managed workflows</h2>
+        <p class="source-line">OpenAI &middot; December 15, 2026 &middot; <a href="https://developers.openai.com/api/docs/deprecations" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>API deprecations: self-serve fine-tuning</em></p>
+
+        <h3>The story</h3>
+        <p>OpenAI&#x27;s API deprecations page says the company will stop accepting new self-serve fine-tuning jobs on December 15 and remove the Fine-tuning tab from the Platform dashboard. Existing fine-tuned models will remain available for inference until their stated retirement dates, and OpenAI points customers to its current customization documentation for alternatives.</p>
+        <p>This is a product-transition notice, not a statement that customization has disappeared. Its practical effect is to force teams with repeatable model-customization pipelines to inventory active jobs, model dependencies and migration options before the self-serve path is no longer available.</p>
+
+        <h3>Why it matters</h3>
+        <p>Fine-tuning choices affect data governance, evaluation and ongoing inference cost. A migration is not complete when a replacement model produces plausible answers; it needs comparable test results, access controls and a clear operating owner.</p>
+        <p>The change also illustrates a wider shift in enterprise AI: capabilities that began as simple dashboard features increasingly sit inside managed product, procurement and compliance workflows.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>The replacement customization routes and their eligibility, pricing and data-handling terms.</li>
+          <li>Whether customers can reproduce task quality with prompting, retrieval or managed customization.</li>
+          <li>How teams preserve evaluation baselines and rollback options during the transition.</li>
+        </ul>
+      </article>
+      <article id="oracle-contract-backlog">
+        <p class="story-number">Story 2</p>
+        <h2>Oracle shows how export controls can reshape AI revenue before a data center is built</h2>
+        <p class="source-line">Reuters &middot; December 14, 2026 &middot; <a href="https://www.reuters.com/technology/oracles-contracted-backlog-falls-despite-42-billion-new-deals-2026-12-14/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Oracle&#x27;s contracted backlog falls despite $42 billion in new deals</em></p>
+
+        <h3>The story</h3>
+        <p>Reuters reported that Oracle&#x27;s contracted backlog fell in its latest quarter even after the company signed $42 billion in new contracts. Oracle said some agreements were removed under a new U.S. rule governing remote access to advanced AI chips, making a regulatory access condition material to the contracts themselves.</p>
+        <p>A backlog is useful only when the underlying capacity, customer eligibility and delivery conditions remain executable. The episode does not say AI demand has vanished; it shows that the conversion of demand into recognized revenue can be changed by rules that apply after a contract is signed.</p>
+
+        <h3>Why it matters</h3>
+        <p>For cloud buyers and investors, contracted capacity is not identical to deployable capacity. Export controls, power connections, hardware availability and customer screening can all become gating conditions for an AI infrastructure project.</p>
+        <p>For providers, compliance is moving closer to revenue operations. Sales teams, legal teams and infrastructure planners need a common view of end users, locations and permitted forms of remote access.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether providers redesign contracts to allocate export-control and customer-eligibility risk more explicitly.</li>
+          <li>The gap between signed AI capacity, commissioned capacity and revenue that can be recognized.</li>
+          <li>How customers diversify model and cloud access when a particular accelerator route becomes restricted.</li>
+        </ul>
+      </article>
+      <article id="sk-hynix-japan-packaging">
+        <p class="story-number">Story 3</p>
+        <h2>SK hynix&#x27;s reported Japan plan puts advanced packaging at the center of the AI supply chain</h2>
+        <p class="source-line">Reuters, citing Nikkei &middot; December 15, 2026 &middot; <a href="https://www.reuters.com/technology/sk-hynix-build-semiconductor-facility-japan-nikkei-reports-2026-12-15/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>SK Hynix to build semiconductor facility in Japan, Nikkei reports</em></p>
+
+        <h3>The story</h3>
+        <p>Reuters, citing Nikkei, reported that SK hynix plans to build its first manufacturing facility in Japan. Nikkei&#x27;s report describes a back-end site in Miyagi for steps such as cutting chips from wafers, packaging them and inspection, with a possible announcement next year.</p>
+        <p>The report should be read as a plan, not a completed investment. Still, the location matters because AI hardware performance and output increasingly depend on packaging, testing, materials and equipment ecosystems as much as on leading-edge wafer fabrication.</p>
+
+        <h3>Why it matters</h3>
+        <p>Advanced memory is a critical input for AI systems, and back-end capacity can be a supply-chain bottleneck. Packaging determines how chips, memory and interconnects are assembled into usable high-performance products.</p>
+        <p>A geographically diversified back-end footprint can reduce certain logistics and supplier-concentration risks, but it also adds execution tasks: qualified equipment, trained labor, yield management and reliable power and materials.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Formal confirmation, investment size, timing and the technologies included in the Miyagi project.</li>
+          <li>Whether the site is designed for high-bandwidth memory, conventional memory or multiple product lines.</li>
+          <li>The effect of new packaging capacity on lead times and pricing for AI server components.</li>
+        </ul>
+      </article>
+      <article id="sec-broker-dealer-crypto">
+        <p class="story-number">Story 4</p>
+        <h2>The SEC proposes to make custody and capital the operating test for broker-led crypto products</h2>
+        <p class="source-line">U.S. Securities and Exchange Commission &middot; December 8, 2026 &middot; <a href="https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets</em></p>
+
+        <h3>The story</h3>
+        <p>The SEC proposed amendments to broker-dealer financial-responsibility rules for tokenized securities and non-security crypto assets, alongside a new customer-protection rule for broker-dealers that custody customers&#x27; non-security crypto assets. The proposal covers net capital, customer protection, books and records, reporting, notifications and asset counts.</p>
+        <p>It is a proposal, not a final rule. But its structure is clear: tokenization does not remove the need to identify customer claims, control private keys and other access credentials, keep authoritative records and maintain enough capital to absorb losses.</p>
+
+        <h3>Why it matters</h3>
+        <p>A defined broker-dealer path could broaden institutional distribution, but it also makes operating discipline visible. A polished wallet interface cannot substitute for segregation, reconciliation and a credible redemption mechanism when a firm is stressed.</p>
+        <p>The same firm may handle tokenized securities and non-security crypto assets, but the legal classification and customer-protection arrangements can differ. Product teams need to design for the applicable regime rather than treating all tokens as one asset class.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Comment letters on capital haircuts, customer protection and the treatment of payment stablecoins.</li>
+          <li>How firms connect onchain data to broker-dealer books, customer statements and periodic asset counts.</li>
+          <li>Whether final rules give banks, brokers and specialist custodians a workable route into tokenized products.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">fine-tuning</span> - 在预训练模型基础上，用特定任务或领域数据继续训练以改变其行为的过程</li>
+        <li><span class="term">inference cost</span> - 模型在实际使用中为生成输出所消耗的计算、托管和服务成本</li>
+        <li><span class="term">evaluation baseline</span> - 用于比较模型、系统或流程变更前后表现的固定测试结果和衡量标准</li>
+        <li><span class="term">retrieval-augmented generation (RAG)</span> - 在生成回答前检索外部资料并把相关内容提供给模型的方法</li>
+        <li><span class="term">contracted backlog</span> - 已签约但尚未确认收入或交付的未来业务金额</li>
+        <li><span class="term">revenue recognition</span> - 企业在满足会计和合同条件后确认收入的规则与时点</li>
+        <li><span class="term">end-use verification</span> - 核实受控产品或技术最终由谁、在何处及如何使用的程序</li>
+        <li><span class="term">export control</span> - 政府限制敏感商品、软件或技术向特定目的地、用户或用途转移的制度</li>
+        <li><span class="term">advanced packaging</span> - 把芯片、内存和互连以高密度方式组合，以提升性能、带宽或能效的封装技术</li>
+        <li><span class="term">supply-chain bottleneck</span> - 限制整体产量或交付速度的关键零件、工序、设备或物流环节</li>
+        <li><span class="term">yield management</span> - 通过工艺控制和测试提高可销售合格产品比例的制造管理方法</li>
+        <li><span class="term">tokenized securities</span> - 以区块链或其他数字账本形式记录或表示的证券权益</li>
+        <li><span class="term">non-security crypto asset</span> - 不被认定为证券、但可被交易或托管的加密资产监管分类</li>
+        <li><span class="term">net capital</span> - 受监管经纪商为吸收损失和履行义务而必须维持的最低净资本</li>
+        <li><span class="term">customer asset segregation</span> - 将客户资产与机构自有资产分开记录、保管和控制的安排</li>
+        <li><span class="term">reconciliation</span> - 核对多个系统或记录中的余额、交易和持仓以发现并解决差异的过程</li>
+        <li><span class="term">custody risk</span> - 资产保管方失误、失窃、破产或无法交付资产的风险</li>
+        <li><span class="term">redemption mechanism</span> - 持有人将代币或份额按规则兑换为现金、基础资产或其他价值的流程</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>The scarce asset in AI is not only chips or models. It is usable, compliant capacity: a product path a customer can rely on, a contract that can still be performed, and a supply chain that can turn components into systems.</p>
+        <p>Crypto market structure is approaching the same test. Institutional distribution will depend less on token labels than on capital, custody controls, reconciled records and a clear customer claim when conditions become difficult.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
