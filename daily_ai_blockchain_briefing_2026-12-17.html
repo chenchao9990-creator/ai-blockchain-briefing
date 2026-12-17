@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Four U.S. states sue major AI companies over alleged high-risk systems, Washington and Beijing discuss AI guardrails, Samsung expands its Texas chip plan, and the FDIC finalizes bank-stablecoin rules." />
+    <title>December 17, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 17, 2026</h1>
+        <p class="headline">AI Moves From Product Race to Accountability, Infrastructure and Rules</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-17.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>Today&#x27;s briefing is about the systems around AI, rather than a new model launch. A multistate lawsuit is testing whether courts can force stronger safeguards, while U.S.-China talks show that frontier AI has become a diplomatic subject as well as a commercial one.</p>
+        <p>The capital and payments layers are moving too. Samsung has expanded its Texas semiconductor plan, and the FDIC has finalized a framework for bank subsidiaries that want to issue payment stablecoins. In both cases, scale depends on capital expenditure, controls and credible operating processes.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#states-ai-safety-lawsuit">1. Four states take AI-safety claims to court, raising the cost of weak deployment controls</a></li>
+        <li><a href="#us-china-ai-guardrails">2. U.S.-China AI guardrail talks make international coordination a business variable</a></li>
+        <li><a href="#samsung-texas-chip-investment">3. Samsung&#x27;s enlarged Texas plan underlines how AI demand is reshaping semiconductor capital expenditure</a></li>
+        <li><a href="#fdic-stablecoin-final-rule">4. The FDIC finalizes a bank-stablecoin rulebook, moving policy toward supervisory execution</a></li>
+      </ol>
+
+      <article id="states-ai-safety-lawsuit">
+        <p class="story-number">Story 1</p>
+        <h2>Four states take AI-safety claims to court, raising the cost of weak deployment controls</h2>
+        <p class="source-line">Associated Press &middot; December 16, 2026 &middot; <a href="https://apnews.com/article/3ebbfc0c52330da83ab6a9a2298fa724" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Four states sue AI companies, seeking stronger safeguards for high-risk systems</em></p>
+
+        <h3>The story</h3>
+        <p>Associated Press reported that the attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire filed a lawsuit against OpenAI, Meta, Anthropic, Google, SpaceX and several Chinese AI companies. The states allege that the companies developed or released dangerous high-risk AI systems and seek additional safety measures before deployment.</p>
+        <p>A lawsuit is an allegation, not a finding of liability. But it changes the operating question for developers and customers: safety claims may be tested through discovery, expert evidence and court orders, rather than only through voluntary policies or future legislation.</p>
+
+        <h3>Why it matters</h3>
+        <p>The case puts deployment governance under commercial pressure. Companies need to show not just that they evaluated a model before launch, but that they can document risk thresholds, escalation decisions, incident response and changes after release.</p>
+        <p>For enterprise buyers, vendor due diligence is no longer only about model quality and price. Contractual audit rights, indemnities, data controls and a clear incident process become more material when regulatory and litigation risk grows.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>The specific remedies the states request and whether a court reaches the merits or procedural questions first.</li>
+          <li>Whether other state attorneys general join, file parallel actions or pursue sector-specific enforcement.</li>
+          <li>How model providers translate safety evaluations into evidence that customers, insurers and courts can assess.</li>
+        </ul>
+      </article>
+      <article id="us-china-ai-guardrails">
+        <p class="story-number">Story 2</p>
+        <h2>U.S.-China AI guardrail talks make international coordination a business variable</h2>
+        <p class="source-line">Reuters &middot; December 15, 2026 &middot; <a href="https://www.youtube.com/watch?v=oBGLIaxfYk4" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Trump says he may set up AI guardrails with China&#x27;s Xi</em></p>
+
+        <h3>The story</h3>
+        <p>Reuters reported that U.S. President Donald Trump said AI guardrails could be the most important topic in talks with Chinese President Xi Jinping, and that the two sides might establish them together. A subsequent Reuters report said the leaders did not reach an agreement at the G20 summit.</p>
+        <p>The significance is not a completed rule. It is the elevation of AI from a technology-policy issue to a bilateral strategic agenda alongside trade and security. Any shared baseline would still need definitions, verification and a way to coexist with export controls and domestic regulation.</p>
+
+        <h3>Why it matters</h3>
+        <p>Cross-border rules influence where companies train models, place data centers, sell advanced chips and distribute software. A vague diplomatic signal can therefore affect procurement and investment well before a treaty exists.</p>
+        <p>The hard problem is enforcement. Safety commitments have limited value if participants cannot agree on what counts as a frontier system, what incidents must be reported and how compliance can be checked without exposing sensitive technical information.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether either government publishes a concrete agenda, working group or shared definition of AI guardrails.</li>
+          <li>How any safety dialogue interacts with existing semiconductor export controls and national-security restrictions.</li>
+          <li>Whether other major AI powers are brought into a broader international framework.</li>
+        </ul>
+      </article>
+      <article id="samsung-texas-chip-investment">
+        <p class="story-number">Story 3</p>
+        <h2>Samsung&#x27;s enlarged Texas plan underlines how AI demand is reshaping semiconductor capital expenditure</h2>
+        <p class="source-line">CNBC &middot; December 16, 2026 &middot; <a href="https://www.cnbc.com/technology/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Samsung expands Texas chip investment to $133 billion for advanced fabs</em></p>
+
+        <h3>The story</h3>
+        <p>CNBC reported that Samsung is expanding its Texas semiconductor investment from $37 billion to $133 billion, with plans for three additional advanced fabs and expanded capacity in Taylor. The reported plan adds to the industry&#x27;s large, long-dated commitments to leading-edge manufacturing in the United States.</p>
+        <p>A fab announcement is not the same as near-term chip output. Advanced manufacturing takes years of construction, equipment installation, yield improvement and customer qualification. The practical signal is that chipmakers still see strategic value in regional capacity despite the scale, cost and execution risk.</p>
+
+        <h3>Why it matters</h3>
+        <p>AI demand has raised the value of the full supply chain, not only AI accelerators. Leading-edge logic, high-bandwidth memory, advanced packaging, power equipment and foundry capacity can each become a supply-chain bottleneck.</p>
+        <p>For investors and enterprise buyers, capital expenditure is an early indicator rather than a completed capability. The relevant measures are construction progress, yields, qualified products and customer orders, not headline spending alone.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>The timetable for construction, equipment deliveries and production at the Taylor facilities.</li>
+          <li>Whether Samsung secures anchor customers and reaches competitive manufacturing yields.</li>
+          <li>The availability of power, water, skilled labor and packaging capacity around the new fabs.</li>
+        </ul>
+      </article>
+      <article id="fdic-stablecoin-final-rule">
+        <p class="story-number">Story 4</p>
+        <h2>The FDIC finalizes a bank-stablecoin rulebook, moving policy toward supervisory execution</h2>
+        <p class="source-line">Federal Deposit Insurance Corporation &middot; December 14, 2026 &middot; <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25361.pdf" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Final rule on payment stablecoin subsidiaries and GENIUS Act standards</em></p>
+
+        <h3>The story</h3>
+        <p>The Federal Deposit Insurance Corporation finalized rules for FDIC-supervised insured depository institutions that seek approval to issue payment stablecoins through subsidiaries. The rule sets application procedures and standards covering activities, reserve assets, governance, reporting, custody and the treatment of tokenized deposits under the GENIUS Act framework.</p>
+        <p>The important transition is from legislative principle to examination-ready operations. A bank-affiliated issuer must be able to demonstrate how it protects reserve assets, honors redemptions, handles custody and meets prudential requirements, not simply describe a token design.</p>
+
+        <h3>Why it matters</h3>
+        <p>A clear approval path can support institutional distribution if issuers can meet the standards. It may also draw a sharper line between a regulated payment claim and crypto products whose liquidity or reserve arrangements are less transparent.</p>
+        <p>The rule joins stablecoin economics to banking supervision. That makes governance, reserve segregation, liquidity management and operational resilience central to product viability and partner confidence.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>The first bank subsidiary applications and how the FDIC applies its approval standard in practice.</li>
+          <li>How issuers document reserve quality, custody arrangements and their redemption mechanism under stress.</li>
+          <li>Whether payment platforms and banks change product roadmaps as the federal pathway becomes usable.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">deployment governance</span> - 模型从测试到上线期间用于批准、监控、升级和暂停使用的管理机制</li>
+        <li><span class="term">risk threshold</span> - 触发更严格控制、人工复核或停止部署的预先设定风险水平</li>
+        <li><span class="term">incident response</span> - 发生安全、运营或合规问题后识别、控制、修复并沟通的程序</li>
+        <li><span class="term">vendor due diligence</span> - 客户在采购前评估供应商能力、合规、财务和运营风险的流程</li>
+        <li><span class="term">indemnity</span> - 合同中一方同意补偿另一方因特定索赔、损失或责任产生费用的约定</li>
+        <li><span class="term">frontier model</span> - 能力处于当前技术前沿、可能带来更高能力和风险的大型人工智能模型</li>
+        <li><span class="term">verification mechanism</span> - 用于确认承诺、数据或行为是否符合要求的可审查程序和证据体系</li>
+        <li><span class="term">export control</span> - 政府限制敏感商品、软件或技术向特定目的地、用户或用途转移的制度</li>
+        <li><span class="term">capital expenditure</span> - 企业用于厂房、设备和长期基础设施的投资，常写作 capex</li>
+        <li><span class="term">foundry</span> - 为外部客户制造半导体芯片的专业晶圆厂</li>
+        <li><span class="term">manufacturing yield</span> - 生产中符合规格且可销售的产品占总产出的比例</li>
+        <li><span class="term">supply-chain bottleneck</span> - 因关键部件、产能、物流或技能不足而限制整体产出的环节</li>
+        <li><span class="term">payment stablecoin</span> - 旨在维持相对稳定价值并用于支付或结算的加密资产</li>
+        <li><span class="term">reserve requirement</span> - 发行方必须持有足够高质量资产以支持负债或赎回承诺的规定</li>
+        <li><span class="term">redemption mechanism</span> - 持有人将代币或份额按规则兑换为现金、基础资产或其他价值的流程</li>
+        <li><span class="term">custody risk</span> - 资产由第三方保管时因控制权、操作失误、破产或安全漏洞产生的风险</li>
+        <li><span class="term">operational resilience</span> - 机构在故障、攻击或压力情形下持续提供关键服务并恢复的能力</li>
+        <li><span class="term">GENIUS Act (Guiding and Establishing National Innovation for U.S. Stablecoins Act)</span> - 美国为支付型稳定币建立联邦监管框架的法律</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>AI and crypto are becoming infrastructure businesses as much as software businesses. Their durability depends on proof: proof that deployment is governed, factories can deliver, rules can be followed and redemptions work when confidence is tested.</p>
+        <p>The useful management question is not whether regulation or investment will slow innovation. It is whether an organization can turn those external constraints into repeatable operating advantages before competitors do.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
