@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Meta expands its custom AI-chip roadmap, Micron reports record AI-memory results, U.S. controls target chip-diversion risk, and SEC staff clarifies the securities-law view on defined onchain lending pools." />
+    <title>December 19, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <style>
+
+      :root {
+        color-scheme: light;
+        --bg: #f6f4ef;
+        --ink: #17202a;
+        --muted: #667085;
+        --line: #ded8cc;
+        --blue: #164a7c;
+        --green: #24765d;
+        --soft-blue: #eaf3fb;
+        --soft-green: #edf7f2;
+        --soft-gold: #fff7e3;
+        --shadow: 0 16px 45px rgba(38, 52, 65, 0.08);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: linear-gradient(180deg, rgba(255, 253, 248, 0.9), rgba(246, 244, 239, 0.92)), var(--bg);
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        font-size: 17px;
+        line-height: 1.62;
+      }
+      a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+      .page { width: min(100%, 860px); margin: 0 auto; padding: 18px 16px 44px; }
+      .site-nav {
+        display: flex; align-items: center; justify-content: space-between; gap: 12px;
+        padding: 6px 0 14px; color: var(--muted); font-size: 0.88rem; font-weight: 750;
+      }
+      .site-nav a { color: var(--muted); text-decoration: none; }
+      .site-nav-links { display: flex; gap: 12px; white-space: nowrap; }
+      .masthead { padding: 28px 0 18px; border-bottom: 1px solid var(--line); }
+      .kicker { margin: 0 0 12px; color: var(--muted); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+      h1 { margin: 0 0 8px; color: var(--blue); font-family: Georgia, "Times New Roman", serif; font-size: clamp(2.05rem, 9vw, 4.5rem); line-height: 0.98; letter-spacing: 0; }
+      .headline { margin: 14px 0 0; font-size: clamp(1.24rem, 4.8vw, 2.1rem); line-height: 1.15; font-weight: 800; color: #151d27; }
+      .meta-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+      .pill { display: inline-flex; align-items: center; min-height: 34px; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: rgba(255,255,255,0.72); color: #3f4a57; font-size: 0.86rem; font-weight: 700; text-decoration: none; }
+      .overview { margin: 22px 0 18px; padding: 17px 17px 15px; border: 1px solid #cfe0ed; border-radius: 14px; background: var(--soft-blue); box-shadow: var(--shadow); }
+      .overview p, .takeaway p { margin: 0 0 12px; }
+      .overview p:last-child, .takeaway p:last-child { margin-bottom: 0; }
+      .toc { margin: 22px 0 22px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+      .toc li { border-bottom: 1px solid var(--line); }
+      .toc a { display: block; padding: 12px 0; color: var(--ink); font-size: 1rem; font-weight: 750; text-decoration: none; }
+      article { margin: 28px 0 0; padding: 0 0 26px; border-bottom: 1px solid var(--line); }
+      h2 { margin: 0 0 14px; color: var(--blue); font-size: clamp(1.55rem, 6vw, 2.4rem); line-height: 1.12; letter-spacing: 0; }
+      h3 { margin: 23px 0 7px; color: var(--green); font-size: 0.94rem; line-height: 1.28; letter-spacing: 0; text-transform: none; }
+      p { margin: 0 0 13px; }
+      .reference { margin: 0 0 18px; padding: 13px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,0.76); font-size: 0.94rem; line-height: 1.46; overflow-wrap: anywhere; }
+      .reference div + div { margin-top: 4px; }
+      .label { font-weight: 800; }
+      .spoken, .discussion, .takeaway { border-radius: 14px; padding: 15px 16px; }
+      .spoken { background: var(--soft-gold); border: 1px solid #ead9ad; font-style: italic; }
+      .discussion { background: var(--soft-blue); border: 1px solid #cfe0ed; font-weight: 780; font-style: italic; }
+      .vocab { display: grid; grid-template-columns: 1fr; gap: 8px; margin: 0; padding: 0; list-style: none; }
+      .vocab li { padding: 9px 10px; border: 1px solid rgba(222,216,204,0.85); border-radius: 10px; background: rgba(255,255,255,0.62); font-size: 0.96rem; line-height: 1.35; }
+      .term { font-weight: 800; }
+      .takeaway { margin: 32px 0 0; background: var(--soft-green); border: 1px solid #c8e2d6; }
+      .footer { margin-top: 28px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+      .footer a { color: var(--muted); }
+      @media (min-width: 720px) {
+        body { font-size: 18px; }
+        .page { padding: 30px 32px 58px; }
+        .masthead { padding-top: 42px; }
+        .overview, .reference, .spoken, .discussion, .takeaway { border-radius: 16px; }
+        .vocab { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media print {
+        body { background: #fff; font-size: 11pt; }
+        .page { width: 100%; padding: 0; }
+        .overview, .reference, .spoken, .discussion, .takeaway, .vocab li { box-shadow: none; break-inside: avoid; }
+        article { break-inside: avoid; }
+        a { color: #000; }
+      }
+
+
+      .masthead { padding-top: 24px; }
+      .sections { margin: 24px 0 6px; }
+      .sections-label { margin: 0 0 10px; color: var(--muted); font-size: 0.78rem; font-weight: 850; letter-spacing: 0.08em; text-transform: uppercase; }
+      .section-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+      .section-card { display: block; min-height: 122px; padding: 16px; border: 1px solid var(--line); border-radius: 14px; background: rgba(255,255,255,0.78); color: var(--ink); text-decoration: none; }
+      .section-card.current { border-color: #cfe0ed; background: var(--soft-blue); }
+      .section-card.breaking { border-color: #ead9ad; background: var(--soft-gold); }
+      .section-card.archive { border-color: #c8e2d6; background: var(--soft-green); }
+      .section-card strong { display: block; margin-bottom: 5px; color: var(--blue); font-size: 1.05rem; }
+      .section-card span { display: block; color: #485463; font-size: 0.91rem; line-height: 1.42; }
+      .reading-note { color: var(--muted); font-size: 0.9rem; }
+      .overview { box-shadow: none; }
+      .story-number { margin: 0 0 7px; color: var(--green); font-size: 0.78rem; font-weight: 850; text-transform: uppercase; }
+      .source-line { margin: 0 0 3px; color: var(--muted); font-size: 0.88rem; font-weight: 750; }
+      .source-title { margin: 0 0 17px; color: #46515e; font-size: 0.88rem; line-height: 1.42; }
+      .source-title a { color: #46515e; }
+      .watch-list { margin: 7px 0 0; padding-left: 1.2rem; }
+      .watch-list li { margin: 0 0 7px; padding-left: 2px; }
+      .terms { margin-top: 30px; padding-top: 1px; }
+      .terms h2 { font-size: 1.45rem; }
+      .term-note { margin-top: -5px; color: var(--muted); font-size: 0.92rem; }
+      @media (max-width: 430px) {
+        body { font-size: 16.5px; line-height: 1.58; }
+        .page { padding-left: 15px; padding-right: 15px; }
+        h1 { font-size: 2.15rem; }
+        .headline { font-size: 1.35rem; }
+        h2 { font-size: 1.55rem; }
+        .overview { padding: 15px; }
+      }
+      @media (min-width: 720px) { .section-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./">AI, Crypto &amp; Tech Power Briefing</a>
+        <div class="site-nav-links">
+          <a href="./">Latest</a>
+          <a href="archive.html">Archive</a>
+        </div>
+      </nav>
+
+      <header class="masthead">
+        <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
+        <h1>December 19, 2026</h1>
+        <p class="headline">AI&#x27;s Next Constraint Is Control: Compute Economics, Supply Chains and Protocol Design</p>
+        <div class="meta-row">
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-19.pdf">PDF</a>
+        </div>
+      </header>
+
+      <section class="sections" aria-label="Sections">
+        <p class="sections-label">Explore sections</p>
+        <div class="section-grid">
+          <a class="section-card current" href="./"><strong>Daily Briefing</strong><span>Today's reader-first AI, crypto and technology stories.</span></a>
+          <a class="section-card breaking" href="breaking-news.html"><strong>Breaking News</strong><span>Major AI, crypto, conflict and US / UK policy updates.</span></a>
+          <a class="section-card archive" href="archive.html"><strong>News Archive</strong><span>Browse previous briefings and PDFs by date.</span></a>
+        </div>
+      </section>
+
+      <section class="overview" aria-label="Executive overview">
+        <h3>Executive overview</h3>
+        <p>Today&#x27;s briefing is about control points beneath the AI boom. Meta is building a four-generation in-house silicon roadmap to reduce the cost of its own workloads, while Micron&#x27;s record results show why high-bandwidth memory has become a scarce and valuable input to AI systems.</p>
+        <p>At the policy and crypto layers, U.S. export rules are tightening around diversion risk, and SEC staff has drawn a narrow line around certain permissionless onchain lending pools. Both stories reward firms that can prove who controls a system, where it runs and what risks remain outside the stated safe harbor.</p>
+      </section>
+
+      <ol class="toc" aria-label="Today's stories">
+        <li><a href="#meta-custom-silicon-roadmap">1. Meta extends its in-house AI-chip roadmap, turning inference cost into a strategic design problem</a></li>
+        <li><a href="#micron-record-ai-memory-results">2. Micron&#x27;s record quarter shows that high-bandwidth memory remains an AI system bottleneck</a></li>
+        <li><a href="#export-controls-chip-diversion">3. New export-control focus makes downstream AI-chip customers part of the compliance perimeter</a></li>
+        <li><a href="#sec-onchain-lending-statement">4. SEC staff gives defined onchain lending pools a narrow securities-law view, not a blanket DeFi pass</a></li>
+      </ol>
+
+      <article id="meta-custom-silicon-roadmap">
+        <p class="story-number">Story 1</p>
+        <h2>Meta extends its in-house AI-chip roadmap, turning inference cost into a strategic design problem</h2>
+        <p class="source-line">Meta &middot; December 16, 2026 &middot; <a href="https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Expanding Meta&#x27;s Custom Silicon to Power Our AI Workloads</em></p>
+
+        <h3>The story</h3>
+        <p>Meta said its MTIA 300 training chip is already in production and outlined three follow-on generations, MTIA 400, 450 and 500. The company says the later chips will be able to handle all workloads, with near-term emphasis on generative-AI inference. It also says the modular designs can use existing rack infrastructure.</p>
+        <p>This is not a claim that Meta will stop buying general-purpose accelerators. It is a move to make a large, repeatable internal workload cheaper and more predictable by aligning chips, systems software, networking and data-center operations around its own applications.</p>
+
+        <h3>Why it matters</h3>
+        <p>For hyperscalers, inference cost is becoming a product and margin variable. A custom chip can be valuable even if it is not the most flexible processor, provided it improves performance per watt or per dollar on the workloads that run continuously at massive scale.</p>
+        <p>The roadmap also changes supplier bargaining power. Custom silicon does not eliminate dependence on foundries, memory, packaging and networking, but it gives a buyer more options than relying solely on a merchant accelerator roadmap.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether the MTIA 400 through 500 schedule translates into material production deployments.</li>
+          <li>Performance, software maturity and utilization relative to externally purchased accelerators.</li>
+          <li>The continuing availability of high-bandwidth memory, advanced packaging and data-center power.</li>
+        </ul>
+      </article>
+      <article id="micron-record-ai-memory-results">
+        <p class="story-number">Story 2</p>
+        <h2>Micron&#x27;s record quarter shows that high-bandwidth memory remains an AI system bottleneck</h2>
+        <p class="source-line">Micron Technology &middot; December 17, 2026 &middot; <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Micron Technology Reports Record Results for the First Quarter of Fiscal 2027</em></p>
+
+        <h3>The story</h3>
+        <p>Micron reported fiscal first-quarter revenue of $63.61 billion and said both revenue and earnings per share exceeded the high end of its guidance. It also forecast another record quarter and linked demand to AI, alongside investment plans in U.S. memory and advanced-packaging capacity.</p>
+        <p>The numbers matter because AI-server demand is not captured by compute chips alone. High-bandwidth memory sits close to the accelerator and determines how much data can be moved fast enough for large models. When that layer is tight, more compute capacity does not automatically become usable capacity.</p>
+
+        <h3>Why it matters</h3>
+        <p>Memory pricing and availability can shape the economics of training and inference. Buyers planning clusters need to model accelerator delivery, memory configuration, packaging and qualification together rather than treating memory as a routine component.</p>
+        <p>Record results are a snapshot, not a guarantee of a durable cycle. Supply additions, customer inventory, technology transitions and capital expenditure can change the balance quickly, so operating metrics matter more than one earnings release.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Micron&#x27;s fiscal second-quarter guidance and commentary on high-bandwidth-memory supply commitments.</li>
+          <li>The pace of new packaging capacity and qualification for new memory generations.</li>
+          <li>Whether AI demand broadens beyond a small group of large cloud and model customers.</li>
+        </ul>
+      </article>
+      <article id="export-controls-chip-diversion">
+        <p class="story-number">Story 3</p>
+        <h2>New export-control focus makes downstream AI-chip customers part of the compliance perimeter</h2>
+        <p class="source-line">U.S. Bureau of Industry and Security &middot; December 18, 2026 &middot; <a href="https://www.bis.gov/regulations/ear/744" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Entity List and end-user controls under the Export Administration Regulations</em></p>
+
+        <h3>The story</h3>
+        <p>Recent U.S. actions added entities linked to advanced-computing and diversion concerns to the export-control perimeter. The Bureau of Industry and Security&#x27;s Entity List rules require licenses for covered dealings with listed parties, while related guidance has emphasized the importance of screening end users and destinations.</p>
+        <p>For cloud providers, distributors and AI infrastructure operators, the question is no longer limited to the first sale of a chip. Compliance can depend on the ultimate user, remote access, ownership links and whether a transaction creates a realistic diversion path to a restricted destination.</p>
+
+        <h3>Why it matters</h3>
+        <p>Export controls now affect commercial architecture. Customer onboarding, reseller contracts, telemetry, geographic access controls and escalation processes can become as relevant as physical shipping records when advanced compute is rented or accessed remotely.</p>
+        <p>The rules can create operational friction, but they also raise the value of a reliable compliance system. Companies that can document due diligence and respond quickly to red flags may preserve legitimate business while reducing enforcement and supply-chain disruption risk.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>New Entity List additions, licensing policy changes and official guidance on remote access.</li>
+          <li>How cloud operators verify downstream customers and handle suspicious use or ownership changes.</li>
+          <li>Whether partners revise contracts, audit rights and data-retention practices for controlled compute.</li>
+        </ul>
+      </article>
+      <article id="sec-onchain-lending-statement">
+        <p class="story-number">Story 4</p>
+        <h2>SEC staff gives defined onchain lending pools a narrow securities-law view, not a blanket DeFi pass</h2>
+        <p class="source-line">U.S. Securities and Exchange Commission &middot; December 16, 2026 &middot; <a href="https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Statement on Onchain Lending Pools</em></p>
+
+        <h3>The story</h3>
+        <p>The SEC&#x27;s Division of Corporation Finance said that covered activities in defined permissionless lending pools for non-security crypto assets do not involve offers and sales of securities. The statement describes pools using smart contracts, collateral, variable rates and either pool tokens or position ledgers, and limits its view to activities that conform to its conditions.</p>
+        <p>The boundaries are as important as the conclusion. The statement does not address tokenized securities, assets that are investment contracts, or questions under the Investment Company Act and Advisers Act. It also distinguishes arrangements where a provider or administrator has privileged control over a contract.</p>
+
+        <h3>Why it matters</h3>
+        <p>A staff statement can reduce uncertainty for a specific protocol design, but it is not a universal approval. Builders must map the actual code, governance rights, asset types and business relationships to the facts covered by the statement rather than borrowing its conclusion by label.</p>
+        <p>For institutional participants, the key issue is control. Upgrade authority, custody arrangements, oracle design, liquidity and liquidation mechanics determine both operational risk and whether a product remains within the stated analysis.</p>
+
+        <h3>What to watch</h3>
+        <ul class="watch-list">
+          <li>Whether protocols change governance or disclosure to fit the covered design more closely.</li>
+          <li>Further SEC guidance on tokenized securities, investment-company issues and intermediaries.</li>
+          <li>How courts and other regulators treat lending products that combine permissionless code with discretionary control.</li>
+        </ul>
+      </article>
+
+      <section class="terms">
+        <h2>Professional terms</h2>
+        <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
+        <ul class="vocab">
+        <li><span class="term">inference cost</span> - 模型在实际运行并生成输出时所消耗的计算、能源和服务成本</li>
+        <li><span class="term">custom silicon</span> - 为特定工作负载而设计的专用芯片，而非通用标准芯片</li>
+        <li><span class="term">workload optimization</span> - 针对特定应用调整硬件、软件和系统配置以提升效率的过程</li>
+        <li><span class="term">performance per watt</span> - 每单位功耗可提供的计算性能，用于衡量能效</li>
+        <li><span class="term">high-bandwidth memory (HBM)</span> - 为 AI 加速器和高性能计算提供高数据传输速率的堆叠式内存</li>
+        <li><span class="term">advanced packaging</span> - 将芯片和内存以高密度互连方式集成的封装技术</li>
+        <li><span class="term">supply-chain bottleneck</span> - 关键部件、产能、物流或技能不足而限制整体产出的环节</li>
+        <li><span class="term">capital expenditure (capex)</span> - 企业投入厂房、设备和长期基础设施的支出</li>
+        <li><span class="term">customer qualification</span> - 客户验证供应商产品、工艺和可靠性是否达到采购标准的流程</li>
+        <li><span class="term">export control</span> - 政府限制敏感商品、软件或技术向特定目的地、用户或用途转移的制度</li>
+        <li><span class="term">Entity List</span> - 美国出口管制清单，列名实体通常须取得许可才能获得受控物项</li>
+        <li><span class="term">end-user due diligence</span> - 核实产品最终用户、用途、所有权和风险信号的合规审查流程</li>
+        <li><span class="term">diversion risk</span> - 受控产品经中间方或非预期路径流向受限用户、地点或用途的风险</li>
+        <li><span class="term">remote access</span> - 通过网络向用户提供软件、数据或计算资源而非交付实体设备的方式</li>
+        <li><span class="term">permissionless lending</span> - 无需第三方逐笔批准，用户可按协议规则参与借贷的机制</li>
+        <li><span class="term">smart contract</span> - 部署在分布式账本上的程序，在预设条件触发时自动执行交易或规则</li>
+        <li><span class="term">loan-to-value ratio (LTV)</span> - 贷款金额与抵押品价值的比例，用于衡量抵押缓冲和清算风险</li>
+        <li><span class="term">liquidation mechanism</span> - 当抵押品价值跌破阈值时，按规则出售抵押品以偿还债务的流程</li>
+        <li><span class="term">governance rights</span> - 对协议规则、资金或技术升级作出决策或控制的权限</li>
+        </ul>
+      </section>
+
+      <section class="takeaway">
+        <h3>Today's big picture</h3>
+        <p>The common thread is that AI and crypto scale through systems, not slogans. Cost advantage requires a full hardware stack, compute access requires provable customer controls, and regulatory clarity only applies when a protocol&#x27;s real design stays inside the stated boundaries.</p>
+        <p>For operators and investors, look for the control point: the memory module that limits a server, the end user behind rented compute, or the administrator who can alter a smart contract. That is often where technical promise becomes either durable advantage or concentrated risk.</p>
+      </section>
+
+      <footer class="footer">
+        <p>Daily AI, Crypto &amp; Tech Power News Study Briefing &middot; <a href="archive.html">Browse the archive</a></p>
+      </footer>
+    </main>
+  </body>
+</html>
