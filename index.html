@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="Meta expands its custom AI-chip roadmap, Micron reports record AI-memory results, U.S. controls target chip-diversion risk, and SEC staff clarifies the securities-law view on defined onchain lending pools." />
-    <title>December 19, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
+    <meta name="description" content="OpenAI releases GPT-Live-1.2 full-duplex video, ERCOT quantifies data-center power requests, SEC staff supports a defined tokenized-securities program, and the SEC rescinds two long-standing Regulation NMS rules." />
+    <title>December 20, 2026 | Daily AI, Crypto &amp; Tech Power Briefing</title>
     <style>
 
       :root {
@@ -127,10 +127,10 @@
 
       <header class="masthead">
         <p class="kicker">AI · Crypto · Tech Power · Policy · Business</p>
-        <h1>December 19, 2026</h1>
-        <p class="headline">AI&#x27;s Next Constraint Is Control: Compute Economics, Supply Chains and Protocol Design</p>
+        <h1>December 20, 2026</h1>
+        <p class="headline">The New AI Stack Is a Live System: Interfaces, Power, Settlement and Market Design</p>
         <div class="meta-row">
-          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-19.pdf">PDF</a>
+          <a class="pill" href="pdf/daily_ai_blockchain_briefing_2026-12-20.pdf">PDF</a>
         </div>
       </header>
 
@@ -145,99 +145,99 @@
 
       <section class="overview" aria-label="Executive overview">
         <h3>Executive overview</h3>
-        <p>Today&#x27;s briefing is about control points beneath the AI boom. Meta is building a four-generation in-house silicon roadmap to reduce the cost of its own workloads, while Micron&#x27;s record results show why high-bandwidth memory has become a scarce and valuable input to AI systems.</p>
-        <p>At the policy and crypto layers, U.S. export rules are tightening around diversion risk, and SEC staff has drawn a narrow line around certain permissionless onchain lending pools. Both stories reward firms that can prove who controls a system, where it runs and what risks remain outside the stated safe harbor.</p>
+        <p>This issue follows the infrastructure beneath today&#x27;s AI and digital-asset products. OpenAI&#x27;s GPT-Live-1.2 puts real-time video into a voice interface, while ERCOT&#x27;s data-center survey shows how quickly planned computing demand can become a power-system question.</p>
+        <p>In capital markets, SEC action on tokenized securities and Regulation NMS shows that digitizing an asset is only one part of the job. The operating rules for custody, shareholder records, execution and best execution remain the real product constraints.</p>
       </section>
 
       <ol class="toc" aria-label="Today's stories">
-        <li><a href="#meta-custom-silicon-roadmap">1. Meta extends its in-house AI-chip roadmap, turning inference cost into a strategic design problem</a></li>
-        <li><a href="#micron-record-ai-memory-results">2. Micron&#x27;s record quarter shows that high-bandwidth memory remains an AI system bottleneck</a></li>
-        <li><a href="#export-controls-chip-diversion">3. New export-control focus makes downstream AI-chip customers part of the compliance perimeter</a></li>
-        <li><a href="#sec-onchain-lending-statement">4. SEC staff gives defined onchain lending pools a narrow securities-law view, not a blanket DeFi pass</a></li>
+        <li><a href="#openai-gpt-live-full-duplex-video">1. OpenAI adds full-duplex video to GPT-Live-1.2, moving AI interfaces from turns to continuous context</a></li>
+        <li><a href="#ercot-data-center-power-demand">2. ERCOT&#x27;s 177.4 GW survey makes power availability a gating input for AI and compute expansion</a></li>
+        <li><a href="#sec-equiniti-tokenization-program">3. SEC staff&#x27;s Equiniti letter shows tokenized shares need a controlled conversion and recordkeeping process</a></li>
+        <li><a href="#sec-regulation-nms-rescission">4. SEC rescinds two Regulation NMS rules, leaving best execution as the enduring market-design test</a></li>
       </ol>
 
-      <article id="meta-custom-silicon-roadmap">
+      <article id="openai-gpt-live-full-duplex-video">
         <p class="story-number">Story 1</p>
-        <h2>Meta extends its in-house AI-chip roadmap, turning inference cost into a strategic design problem</h2>
-        <p class="source-line">Meta &middot; December 16, 2026 &middot; <a href="https://about.fb.com/news/2026/03/expanding-metas-custom-silicon-to-power-our-ai-workloads/" target="_blank" rel="noopener">Read source</a></p>
-        <p class="source-title"><em>Expanding Meta&#x27;s Custom Silicon to Power Our AI Workloads</em></p>
+        <h2>OpenAI adds full-duplex video to GPT-Live-1.2, moving AI interfaces from turns to continuous context</h2>
+        <p class="source-line">OpenAI &middot; December 18, 2026 &middot; <a href="https://openai.com/zh-Hans-CN/index/introducing-gpt-live-1-2/" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Introducing GPT-Live-1.2 with full-duplex video</em></p>
 
         <h3>The story</h3>
-        <p>Meta said its MTIA 300 training chip is already in production and outlined three follow-on generations, MTIA 400, 450 and 500. The company says the later chips will be able to handle all workloads, with near-term emphasis on generative-AI inference. It also says the modular designs can use existing rack infrastructure.</p>
-        <p>This is not a claim that Meta will stop buying general-purpose accelerators. It is a move to make a large, repeatable internal workload cheaper and more predictable by aligning chips, systems software, networking and data-center operations around its own applications.</p>
+        <p>OpenAI released GPT-Live-1.2, a voice model that can listen, speak and process live video at the same time. In ChatGPT, eligible users can share a camera or phone screen while continuing a conversation; developers can use the model&#x27;s full-duplex video capability through the API.</p>
+        <p>The change is more than a new input type. A turn-based chatbot receives a request, then responds. A live interface needs to manage changing visual context, interruptions, timing and user attention while maintaining a coherent task. That shifts product design toward real-time orchestration rather than prompt-response exchange.</p>
 
         <h3>Why it matters</h3>
-        <p>For hyperscalers, inference cost is becoming a product and margin variable. A custom chip can be valuable even if it is not the most flexible processor, provided it improves performance per watt or per dollar on the workloads that run continuously at massive scale.</p>
-        <p>The roadmap also changes supplier bargaining power. Custom silicon does not eliminate dependence on foundries, memory, packaging and networking, but it gives a buyer more options than relying solely on a merchant accelerator roadmap.</p>
+        <p>Live video can make AI more useful in physical and operational work, such as troubleshooting equipment, reviewing a form or guiding a field task. But the commercial value depends on latency, reliability, privacy controls and whether the system knows when to stay quiet rather than merely on model capability.</p>
+        <p>For developers, continuous multimodal sessions change cost modeling. Audio, video, streaming transport and backend tool delegation all consume resources differently from text requests, so pricing and product limits need to reflect the entire session rather than a simple token count.</p>
 
         <h3>What to watch</h3>
         <ul class="watch-list">
-          <li>Whether the MTIA 400 through 500 schedule translates into material production deployments.</li>
-          <li>Performance, software maturity and utilization relative to externally purchased accelerators.</li>
-          <li>The continuing availability of high-bandwidth memory, advanced packaging and data-center power.</li>
+          <li>Whether live video becomes a repeatable workflow in support, training and field-service software.</li>
+          <li>Latency, interruption handling and error recovery in real use.</li>
+          <li>How enterprises set consent, retention and access rules for live camera and screen data.</li>
         </ul>
       </article>
-      <article id="micron-record-ai-memory-results">
+      <article id="ercot-data-center-power-demand">
         <p class="story-number">Story 2</p>
-        <h2>Micron&#x27;s record quarter shows that high-bandwidth memory remains an AI system bottleneck</h2>
-        <p class="source-line">Micron Technology &middot; December 17, 2026 &middot; <a href="https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx" target="_blank" rel="noopener">Read source</a></p>
-        <p class="source-title"><em>Micron Technology Reports Record Results for the First Quarter of Fiscal 2027</em></p>
+        <h2>ERCOT&#x27;s 177.4 GW survey makes power availability a gating input for AI and compute expansion</h2>
+        <p class="source-line">Electric Reliability Council of Texas &middot; December 10, 2026 &middot; <a href="https://www.ercot.com/files/docs/2026/12/10/ERCOT-Data-Center-State-and-Community-Impact-Report-2026-.pdf" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Data Center State and Community Impact Report</em></p>
 
         <h3>The story</h3>
-        <p>Micron reported fiscal first-quarter revenue of $63.61 billion and said both revenue and earnings per share exceeded the high end of its guidance. It also forecast another record quarter and linked demand to AI, alongside investment plans in U.S. memory and advanced-packaging capacity.</p>
-        <p>The numbers matter because AI-server demand is not captured by compute chips alone. High-bandwidth memory sits close to the accelerator and determines how much data can be moved fast enough for large models. When that layer is tight, more compute capacity does not automatically become usable capacity.</p>
+        <p>ERCOT&#x27;s survey of 429 planned data-center and virtual-currency-mining facilities found 177.4 GW of requested grid demand. The figure is a non-coincident request, not a forecast of simultaneous consumption, and it comes from developer responses that ERCOT says it has not independently verified. Even so, it is larger than the system demand ERCOT serves today.</p>
+        <p>The split is revealing. ERCOT says roughly 95% of surveyed facilities reported no virtual-currency mining activity and represented more than 99% of requested capacity. The immediate scale question is therefore mostly about data centers and AI computing, not a revival of classic crypto-mining load.</p>
 
         <h3>Why it matters</h3>
-        <p>Memory pricing and availability can shape the economics of training and inference. Buyers planning clusters need to model accelerator delivery, memory configuration, packaging and qualification together rather than treating memory as a routine component.</p>
-        <p>Record results are a snapshot, not a guarantee of a durable cycle. Supply additions, customer inventory, technology transitions and capital expenditure can change the balance quickly, so operating metrics matter more than one earnings release.</p>
+        <p>AI investment is increasingly constrained by interconnection, generation, transmission, water and local permitting. A data-center announcement is not the same as a deployable cluster: capacity must clear each of those physical and regulatory steps.</p>
+        <p>The non-coincident nature of the figure matters for investors and policymakers. Summing every requested peak can overstate near-term grid needs, but ignoring the queue can understate the cost and planning challenge. Good decisions need project maturity, load flexibility and contract evidence, not just a headline gigawatt number.</p>
 
         <h3>What to watch</h3>
         <ul class="watch-list">
-          <li>Micron&#x27;s fiscal second-quarter guidance and commentary on high-bandwidth-memory supply commitments.</li>
-          <li>The pace of new packaging capacity and qualification for new memory generations.</li>
-          <li>Whether AI demand broadens beyond a small group of large cloud and model customers.</li>
+          <li>Which applicants secure interconnection, power contracts and construction financing.</li>
+          <li>ERCOT and Public Utility Commission decisions on large-load planning and cost allocation.</li>
+          <li>Whether operators use on-site generation, demand response or flexible computing to reduce peak-grid exposure.</li>
         </ul>
       </article>
-      <article id="export-controls-chip-diversion">
+      <article id="sec-equiniti-tokenization-program">
         <p class="story-number">Story 3</p>
-        <h2>New export-control focus makes downstream AI-chip customers part of the compliance perimeter</h2>
-        <p class="source-line">U.S. Bureau of Industry and Security &middot; December 18, 2026 &middot; <a href="https://www.bis.gov/regulations/ear/744" target="_blank" rel="noopener">Read source</a></p>
-        <p class="source-title"><em>Entity List and end-user controls under the Export Administration Regulations</em></p>
+        <h2>SEC staff&#x27;s Equiniti letter shows tokenized shares need a controlled conversion and recordkeeping process</h2>
+        <p class="source-line">U.S. Securities and Exchange Commission &middot; December 18, 2026 &middot; <a href="https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>Equiniti Tokenization Program</em></p>
 
         <h3>The story</h3>
-        <p>Recent U.S. actions added entities linked to advanced-computing and diversion concerns to the export-control perimeter. The Bureau of Industry and Security&#x27;s Entity List rules require licenses for covered dealings with listed parties, while related guidance has emphasized the importance of screening end users and destinations.</p>
-        <p>For cloud providers, distributors and AI infrastructure operators, the question is no longer limited to the first sale of a chip. Compliance can depend on the ultimate user, remote access, ownership links and whether a transaction creates a realistic diversion path to a restricted destination.</p>
+        <p>The SEC Division of Corporation Finance said it would not recommend enforcement action, subject to stated representations, if issuers use Equiniti&#x27;s program to reformat eligible securities between traditional and tokenized forms without Securities Act registration. The letter treats the conversion as a change of format only when it does not change a holder&#x27;s rights.</p>
+        <p>The practical point is not that every tokenized stock is exempt from securities rules. The program described a conversion process connected to issuer records and eligible securities, with the legal rights of the securityholder preserved. The narrow fact pattern is the basis for the staff position.</p>
 
         <h3>Why it matters</h3>
-        <p>Export controls now affect commercial architecture. Customer onboarding, reseller contracts, telemetry, geographic access controls and escalation processes can become as relevant as physical shipping records when advanced compute is rented or accessed remotely.</p>
-        <p>The rules can create operational friction, but they also raise the value of a reliable compliance system. Companies that can document due diligence and respond quickly to red flags may preserve legitimate business while reducing enforcement and supply-chain disruption risk.</p>
+        <p>Tokenization projects often focus on the blockchain transfer, but public-market infrastructure starts with the authoritative shareholder record, corporate actions, restrictions and reconciliations. A viable design must link onchain movement to those existing controls rather than treating the token as a detached asset.</p>
+        <p>A no-action position can reduce a specific legal uncertainty, but it is not a rule change or a general safe harbor. Institutions still need to assess custody, broker-dealer, transfer-agent, trading-venue and disclosure obligations around their own product design.</p>
 
         <h3>What to watch</h3>
         <ul class="watch-list">
-          <li>New Entity List additions, licensing policy changes and official guidance on remote access.</li>
-          <li>How cloud operators verify downstream customers and handle suspicious use or ownership changes.</li>
-          <li>Whether partners revise contracts, audit rights and data-retention practices for controlled compute.</li>
+          <li>Whether issuers use the program for operating tokenized-share pilots.</li>
+          <li>How token holders are reconciled with transfer-agent records and corporate actions.</li>
+          <li>Further SEC guidance on secondary trading, custody and settlement for digital securities.</li>
         </ul>
       </article>
-      <article id="sec-onchain-lending-statement">
+      <article id="sec-regulation-nms-rescission">
         <p class="story-number">Story 4</p>
-        <h2>SEC staff gives defined onchain lending pools a narrow securities-law view, not a blanket DeFi pass</h2>
-        <p class="source-line">U.S. Securities and Exchange Commission &middot; December 16, 2026 &middot; <a href="https://www.sec.gov/newsroom/speeches-statements/corpfin-statement-onchain-lending-pools-121626" target="_blank" rel="noopener">Read source</a></p>
-        <p class="source-title"><em>Statement on Onchain Lending Pools</em></p>
+        <h2>SEC rescinds two Regulation NMS rules, leaving best execution as the enduring market-design test</h2>
+        <p class="source-line">U.S. Securities and Exchange Commission &middot; December 18, 2026 &middot; <a href="https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e" target="_blank" rel="noopener">Read source</a></p>
+        <p class="source-title"><em>SEC Rescinds Regulation NMS Rules 611 and 610(e)</em></p>
 
         <h3>The story</h3>
-        <p>The SEC&#x27;s Division of Corporation Finance said that covered activities in defined permissionless lending pools for non-security crypto assets do not involve offers and sales of securities. The statement describes pools using smart contracts, collateral, variable rates and either pool tokens or position ledgers, and limits its view to activities that conform to its conditions.</p>
-        <p>The boundaries are as important as the conclusion. The statement does not address tokenized securities, assets that are investment contracts, or questions under the Investment Company Act and Advisers Act. It also distinguishes arrangements where a provider or administrator has privileged control over a contract.</p>
+        <p>The SEC adopted amendments to rescind Regulation NMS Rule 611, the trade-through restriction for national market system stocks, and Rule 610(e), which restricted locked and crossed quotations. It also amended parts of the national best bid and offer definition and related terms. The changes take effect 180 days after publication in the Federal Register.</p>
+        <p>The Commission argues the 2005 rules no longer fit a more fragmented and complex market. The repeal gives trading venues and broker-dealers more flexibility, but it does not remove their duty of best execution. That distinction will matter as new venue designs, including tokenized-securities platforms, seek to compete on execution and settlement.</p>
 
         <h3>Why it matters</h3>
-        <p>A staff statement can reduce uncertainty for a specific protocol design, but it is not a universal approval. Builders must map the actual code, governance rights, asset types and business relationships to the facts covered by the statement rather than borrowing its conclusion by label.</p>
-        <p>For institutional participants, the key issue is control. Upgrade authority, custody arrangements, oracle design, liquidity and liquidation mechanics determine both operational risk and whether a product remains within the stated analysis.</p>
+        <p>Market structure is product infrastructure. Removing a routing constraint may lower connection and compliance costs for some participants, yet it also puts more weight on firms&#x27; policies for measuring price, speed, fill probability and conflicts when they choose where an order goes.</p>
+        <p>For digital-asset builders, the lesson is caution around claims that instant or continuous trading alone produces better outcomes. A market can settle quickly and still require clear rules for order handling, accessible quotes, surveillance and customer protection.</p>
 
         <h3>What to watch</h3>
         <ul class="watch-list">
-          <li>Whether protocols change governance or disclosure to fit the covered design more closely.</li>
-          <li>Further SEC guidance on tokenized securities, investment-company issues and intermediaries.</li>
-          <li>How courts and other regulators treat lending products that combine permissionless code with discretionary control.</li>
+          <li>The final effective date after Federal Register publication and implementation guidance.</li>
+          <li>Broker-dealer changes to routing, disclosure and best-execution review processes.</li>
+          <li>Whether new equity and tokenized-security venues use the flexibility to offer differentiated execution models.</li>
         </ul>
       </article>
 
@@ -245,32 +245,31 @@
         <h2>Professional terms</h2>
         <p class="term-note">Important business, policy, AI and crypto terms. Abbreviations should include the full form.</p>
         <ul class="vocab">
-        <li><span class="term">inference cost</span> - 模型在实际运行并生成输出时所消耗的计算、能源和服务成本</li>
-        <li><span class="term">custom silicon</span> - 为特定工作负载而设计的专用芯片，而非通用标准芯片</li>
-        <li><span class="term">workload optimization</span> - 针对特定应用调整硬件、软件和系统配置以提升效率的过程</li>
-        <li><span class="term">performance per watt</span> - 每单位功耗可提供的计算性能，用于衡量能效</li>
-        <li><span class="term">high-bandwidth memory (HBM)</span> - 为 AI 加速器和高性能计算提供高数据传输速率的堆叠式内存</li>
-        <li><span class="term">advanced packaging</span> - 将芯片和内存以高密度互连方式集成的封装技术</li>
-        <li><span class="term">supply-chain bottleneck</span> - 关键部件、产能、物流或技能不足而限制整体产出的环节</li>
-        <li><span class="term">capital expenditure (capex)</span> - 企业投入厂房、设备和长期基础设施的支出</li>
-        <li><span class="term">customer qualification</span> - 客户验证供应商产品、工艺和可靠性是否达到采购标准的流程</li>
-        <li><span class="term">export control</span> - 政府限制敏感商品、软件或技术向特定目的地、用户或用途转移的制度</li>
-        <li><span class="term">Entity List</span> - 美国出口管制清单，列名实体通常须取得许可才能获得受控物项</li>
-        <li><span class="term">end-user due diligence</span> - 核实产品最终用户、用途、所有权和风险信号的合规审查流程</li>
-        <li><span class="term">diversion risk</span> - 受控产品经中间方或非预期路径流向受限用户、地点或用途的风险</li>
-        <li><span class="term">remote access</span> - 通过网络向用户提供软件、数据或计算资源而非交付实体设备的方式</li>
-        <li><span class="term">permissionless lending</span> - 无需第三方逐笔批准，用户可按协议规则参与借贷的机制</li>
-        <li><span class="term">smart contract</span> - 部署在分布式账本上的程序，在预设条件触发时自动执行交易或规则</li>
-        <li><span class="term">loan-to-value ratio (LTV)</span> - 贷款金额与抵押品价值的比例，用于衡量抵押缓冲和清算风险</li>
-        <li><span class="term">liquidation mechanism</span> - 当抵押品价值跌破阈值时，按规则出售抵押品以偿还债务的流程</li>
-        <li><span class="term">governance rights</span> - 对协议规则、资金或技术升级作出决策或控制的权限</li>
+        <li><span class="term">full-duplex</span> - 系统可同时接收和输出信息，而非轮流进行的通信方式</li>
+        <li><span class="term">multimodal interface</span> - 能够处理文本、语音、图像或视频等多种信息形式的用户界面</li>
+        <li><span class="term">real-time orchestration</span> - 在持续互动中协调模型、数据流、工具调用和用户体验的过程</li>
+        <li><span class="term">latency budget</span> - 为保证可用体验而允许各处理环节消耗的总延迟上限</li>
+        <li><span class="term">application programming interface (API)</span> - 让不同软件系统按照规则交换数据和调用功能的接口</li>
+        <li><span class="term">interconnection queue</span> - 发电、储能或大型用电项目等待接入电网审批和建设的项目队列</li>
+        <li><span class="term">non-coincident demand</span> - 分别计算各项目峰值后相加的需求，不假设它们在同一时刻达到峰值</li>
+        <li><span class="term">demand response</span> - 用户在电网紧张或价格高时按激励减少、转移或调整用电的机制</li>
+        <li><span class="term">cost allocation</span> - 在项目、用户和系统之间分配基础设施建设或运营成本的方法</li>
+        <li><span class="term">tokenized securities</span> - 以区块链或其他数字账本形式表示的证券权益</li>
+        <li><span class="term">transfer agent</span> - 维护证券持有人记录并处理过户、分红等事务的受监管机构</li>
+        <li><span class="term">authoritative record</span> - 法律或运营上被认定为最终有效依据的正式记录</li>
+        <li><span class="term">corporate action</span> - 发行人影响证券持有人的事件，例如派息、拆股或投票</li>
+        <li><span class="term">no-action letter</span> - 监管机构表示在特定事实和条件下通常不会建议采取执法行动的书面回应</li>
+        <li><span class="term">best execution</span> - 券商为客户订单寻求最有利执行条件的持续义务</li>
+        <li><span class="term">trade-through</span> - 订单以劣于其他受保护报价的价格成交的情形</li>
+        <li><span class="term">national best bid and offer (NBBO)</span> - 美国全国市场系统中可即时执行的最佳买入价和卖出价基准</li>
+        <li><span class="term">market fragmentation</span> - 交易活动分散在多个交易场所、流动性池或执行渠道的状态</li>
         </ul>
       </section>
 
       <section class="takeaway">
         <h3>Today's big picture</h3>
-        <p>The common thread is that AI and crypto scale through systems, not slogans. Cost advantage requires a full hardware stack, compute access requires provable customer controls, and regulatory clarity only applies when a protocol&#x27;s real design stays inside the stated boundaries.</p>
-        <p>For operators and investors, look for the control point: the memory module that limits a server, the end user behind rented compute, or the administrator who can alter a smart contract. That is often where technical promise becomes either durable advantage or concentrated risk.</p>
+        <p>The visible AI feature, the data-center campus and the onchain share are all endpoints of a larger system. The durable advantage lies in managing the real-time session, securing power and interconnection, preserving an authoritative ownership record and proving execution quality.</p>
+        <p>For operators, separate capability from deployability. A model can see video, a developer can request gigawatts and a share can have a token, but each becomes a scalable business only when the underlying operating controls hold up under regulation, cost and daily use.</p>
       </section>
 
       <footer class="footer">
