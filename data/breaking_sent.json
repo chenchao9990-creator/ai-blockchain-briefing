@@ -2206,5 +2206,17 @@
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
     "published_at": "2026-12-26T21:30:32+00:00",
     "sent_at": "2026-12-26T21:32:52.531249+00:00"
+  },
+  {
+    "key": "a357d33196b81183c676",
+    "headline": "The Pixel Tag is almost the best Android tracker around",
+    "story": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+    "keywords": "AI (artificial intelligence)",
+    "category": "AI",
+    "importance_score": "9",
+    "publication": "The Verge",
+    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "published_at": "2026-12-28T12:00:00+00:00",
+    "sent_at": "2026-12-28T12:08:24.105867+00:00"
   }
 ]
