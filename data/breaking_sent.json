@@ -2218,5 +2218,17 @@
     "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
     "published_at": "2026-12-28T12:00:00+00:00",
     "sent_at": "2026-12-28T12:08:24.105867+00:00"
+  },
+  {
+    "key": "883136570bdb24c819a5",
+    "headline": "Google pulls yet another Pixel AI feature that it hyped at launch",
+    "story": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31st, […]",
+    "keywords": "AI (artificial intelligence)",
+    "category": "AI",
+    "importance_score": "9",
+    "publication": "The Verge",
+    "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+    "published_at": "2026-12-30T11:00:48+00:00",
+    "sent_at": "2026-12-30T11:05:09.798462+00:00"
   }
 ]
