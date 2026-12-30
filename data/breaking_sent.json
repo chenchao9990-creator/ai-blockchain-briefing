@@ -2230,5 +2230,17 @@
     "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
     "published_at": "2026-12-30T11:00:48+00:00",
     "sent_at": "2026-12-30T11:05:09.798462+00:00"
+  },
+  {
+    "key": "d59403fd4f355a26146a",
+    "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "story": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+    "keywords": "GPU (graphics processing unit) | semiconductor supply chain | compute capacity",
+    "category": "AI",
+    "importance_score": "9",
+    "publication": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "published_at": "2026-12-30T13:00:00+00:00",
+    "sent_at": "2026-12-30T13:05:30.741783+00:00"
   }
 ]
