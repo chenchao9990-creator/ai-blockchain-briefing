@@ -2254,5 +2254,17 @@
     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
     "published_at": "2026-12-31T12:00:00+00:00",
     "sent_at": "2026-12-31T12:07:36.602673+00:00"
+  },
+  {
+    "key": "36acc1d6577328877e28",
+    "headline": "Google raises Pixel 11 prices by up to $350",
+    "story": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+    "keywords": "AI (artificial intelligence)",
+    "category": "AI",
+    "importance_score": "9",
+    "publication": "The Verge",
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "published_at": "2027-01-01T18:03:32+00:00",
+    "sent_at": "2027-01-01T18:42:18.051388+00:00"
   }
 ]
